@@ -421,6 +421,13 @@
       "label": "Herbst-Kiste 2025"
     },
     {
+      "title": "20.000 Kristalle",
+      "image": "/img/20.000_Kristalle_18.png",
+      "description": "Unendlichkeit\n\nWird direkt aktiviert!\nAnzahl: 20.000 Kristalle\n\nDiamant",
+      "credits": "",
+      "label": "Winter-Kiste 2026"
+    },
+    {
       "title": "26.3 Blöcke",
       "image": "/img/26.3_Blöcke_18.png",
       "description": "Spielerkopf",
@@ -1844,6 +1851,20 @@
       "label": ""
     },
     {
+      "title": "Custom-Prefix (Bonze)",
+      "image": "/img/custom_prefix_bonze.png",
+      "description": "Schärfe I\n\nAktiviert den Custom-Prefix (Bonze) per Rechtsklick!\nLaufzeit: 30 Tage\nSigniert von AbgegrieftHD am 01.06.2026\n\nDrachenei",
+      "credits": "",
+      "label": "Sommer-Kiste 2026"
+    },
+    {
+      "title": "Custom-Prefix (Evil)",
+      "image": "/img/custom_prefix_evil.png",
+      "description": "Schärfe I\n\nAktiviert den Custom-Prefix (Evil) per Rechtsklick!\nLaufzeit: 30 Tage\nSigniert von AbgegrieftHD am 01.06.2026\n\nFeuerkugel",
+      "credits": "",
+      "label": "Sommer-Kiste 2026"
+    },
+    {
       "title": "Custom-Prefix (GOAT)",
       "image": "/img/GOAT-Rank.png",
       "description": "Schärfe I\n\nAktiviert den Custom-Prefix (GOAT) per Rechtsklick!\nLaufzeit: Lifetime\nSigniert von AbgegrieftHD am 08.07.2026\n\nLeuchtfeuer",
@@ -1857,45 +1878,45 @@
       "label": "Halloween-Kiste 2026"
     },
     {
-      "title": "Custom-Prefix (Zauberer)",
-      "image": "/img/Custom-Prefix_(Zauberer)_18.png",
-      "description": "Schärfe I\n\nAktiviert den Custom-Prefix (Zauberer) per Rechtsklick!\nLaufzeit: 30 Tage\nSigniert von AbgegrieftHD am 25.09.2026\n\nZaubertisch",
-      "label": "Magische-Prefix-Kiste 2026"
-    },
-    {
-      "title": "Custom-Prefix | Bonze",
-      "image": "/img/custom_prefix_bonze.png",
-      "description": "Schärfe I\n\nAktiviert den Custom-Prefix (Bonze) per Rechtsklick!\nLaufzeit: 30 Tage\nSigniert von AbgegrieftHD am 01.06.2026\n\nDrachenei",
-      "credits": "",
-      "label": "Sommer-Kiste 2026"
-    },
-    {
-      "title": "Custom-Prefix | Evil",
-      "image": "/img/custom_prefix_evil.png",
-      "description": "Schärfe I\n\nAktiviert den Custom-Prefix (Evil) per Rechtsklick!\nLaufzeit: 30 Tage\nSigniert von AbgegrieftHD am 01.06.2026\n\nFeuerkugel",
-      "credits": "",
-      "label": "Sommer-Kiste 2026"
-    },
-    {
-      "title": "Custom-Prefix | Prinz",
+      "title": "Custom-Prefix (Prinz)",
       "image": "/img/prinz_prefix_hk26.png",
       "description": "Schärfe I\n\nAktiviert den Custom-Prefix (Prinz) per Rechtsklick!\nLaufzeit: Lifetime\nSigniert von AbgegrieftHD am 31.08.2026\n\nDiamanthelm",
       "credits": "",
       "label": "Herbst-Kiste 2026"
     },
     {
-      "title": "Custom-Prefix | Prinzessin",
+      "title": "Custom-Prefix (Prinzessin)",
       "image": "/img/prinzessin_prefix_hk26.png",
       "description": "Schärfe I\n\nAktiviert den Custom-Prefix (Prinzessin) per Rechtsklick!\nLaufzeit: Lifetime\nSigniert von AbgegrieftHD am 31.08.2026\n\nGoldhelm",
       "credits": "",
       "label": "Herbst-Kiste 2026"
     },
     {
-      "title": "Custom-Prefix | Rentner",
+      "title": "Custom-Prefix (Rentner)",
       "image": "/img/custom_prefix_rentner.png",
       "description": "Schärfe I\n\nAktiviert den Custom-Prefix (Rentner) per Rechtsklick!\nLaufzeit: Lifetime\nSigniert von AbgegrieftHD am 01.06.2026\n\nKnochen",
       "credits": "",
       "label": "Sommer-Kiste 2026"
+    },
+    {
+      "title": "Custom-Prefix (Schneemann)",
+      "image": "/img/Custom-Prefix_(Schneemann)_18.png",
+      "description": "Schärfe I\n\nAktiviert den Custom-Prefix (Schneemann) per Rechtsklick!\nSigniert von AbgegrieftHD am 01.12.2026\n\nKarotte",
+      "credits": "",
+      "label": "Winter-Kiste 2026"
+    },
+    {
+      "title": "Custom-Prefix (Wichtel)",
+      "image": "/img/Custom-Prefix_(Wichtel)_18.png",
+      "description": "Schärfe I\n\nAktiviert den Custom-Prefix (Wichtel) per Rechtsklick!\nSigniert von AbgegrieftHD am 01.12.2026\n\nGoldener Apfel",
+      "credits": "",
+      "label": "Winter-Kiste 2026"
+    },
+    {
+      "title": "Custom-Prefix (Zauberer)",
+      "image": "/img/Custom-Prefix_(Zauberer)_18.png",
+      "description": "Schärfe I\n\nAktiviert den Custom-Prefix (Zauberer) per Rechtsklick!\nLaufzeit: 30 Tage\nSigniert von AbgegrieftHD am 25.09.2026\n\nZaubertisch",
+      "label": "Magische-Prefix-Kiste 2026"
     },
     {
       "title": "Cyrektar's Feuerball",
@@ -1914,6 +1935,13 @@
       "image": "/img/rfOQ8zY.png",
       "description": "Haltbarkeit 100\nUnendlichkeit 100\n\nMit Blut, Schweiß und Tränen geschrieben.\nSigniert von Bantor am 12.07.2020\n\nBuch",
       "label": "Supreme-Kiste"
+    },
+    {
+      "title": "Das legendäre Weihnachtsentchen",
+      "image": "/img/Das_legendäre_Weihnachtsentchen_18.png",
+      "description": "Haltbarkeit X\nGlück X\nVerbrennung X\n\nMit Liebe signiert. Gegen meinen Willen serviert.\nSigniert von EntchenBuilds am 01.12.2026\n\nGebratenes Hühnchen",
+      "credits": "",
+      "label": "Winter-Kiste 2026"
     },
     {
       "title": "Dauerhaftes God Recht (diesmal 3-mailg)",
@@ -3635,6 +3663,13 @@
       "label": "Zoll-Event 2020"
     },
     {
+      "title": "Ewiges Community-Eis",
+      "image": "/img/Ewiges_Community-Eis_18.png",
+      "description": "Schutz enchantment.level.2026\nUnendlichkeit enchantment.level.2026\n\nUnschmelzbar - wie der Zusammenhalt in der Community!\nSigniert von jedem GrieferGames-Spieler am 24.12.2026\n\nPackeis",
+      "credits": "",
+      "label": "Adventskalender 2026"
+    },
+    {
       "title": "Exklusive GrieferGames-Tasse",
       "image": "/img/JHWGd56.png",
       "description": "Unendlichkeit I\n\nDieses Item erstellt dir einen exklusiven Code für eine gratis GrieferGames-Tasse.\nStatus: Verbraucht / Unbenutzt\nSigniert von AbgegrieftHD am 31.07.2024\n\nBlumentopf",
@@ -3651,6 +3686,13 @@
       "image": "/img/o104nRH.png",
       "description": "Flamme X\n\nDieses Item ist einmalig zu Silvester 2023!\nSigniert von AbgegrieftHD am 31.12.2023\n\nFeuerwerksstern",
       "label": "Silvester 2023"
+    },
+    {
+      "title": "Farbwechsel-Glas",
+      "image": "/img/Farbwechsel-Glas_18.png",
+      "description": "Änderung: 3s\n\nWeißes Glas",
+      "credits": "",
+      "label": "Winter-Kiste 2026"
     },
     {
       "title": "Feder des Herbstwinds",
@@ -3757,6 +3799,13 @@
       "image": "/img/lGC5Rq0.png",
       "description": "Unendlichkeit I\n\nNetherstern",
       "label": "Supreme-Kiste"
+    },
+    {
+      "title": "Frostiges Winter-Bundle",
+      "image": "/img/111_Frostiges_Winter-Bundle_11_18.png",
+      "description": "Glück I\n\nDu erhältst 15 OP-Kisten & 20 Winter-Kisten!\nSigniert von AbgegrieftHD am 01.12.2026\n\nPackeis",
+      "credits": "",
+      "label": "Winter-Kiste 2026"
     },
     {
       "title": "Frühblüter",
@@ -4628,6 +4677,13 @@
       "description": "Schärfe I\n\nSuche dir einen Hauptgewinn aus der Goldenen Herbst-Kiste per Rechtsklick aus!\nEs sind nicht alle Hauptgewinne inbegriffen! (z.B. Hero)\nSigniert von AbgegrieftHD am 31.08.2026\n\nVerzaubertes Buch",
       "credits": "",
       "label": "Herbst-Kiste 2026"
+    },
+    {
+      "title": "Hauptgewinn-Ticket",
+      "image": "/img/111_Hauptgewinn-Ticket_111_18.png",
+      "description": "Schärfe I\n\nSuche dir einen Hauptgewinn aus der Großen Winter-Kiste per Rechtsklick aus!\nEs sind nicht alle Hauptgewinne inbegriffen! (z. B. Hero)\nSigniert von AbgegrieftHD am 01.12.2026\n\nVerzaubertes Buch",
+      "credits": "",
+      "label": "Winter-Kiste 2026"
     },
     {
       "title": "Hebel (Effizienz -1)",
@@ -6893,6 +6949,13 @@
       "label": "Halloween-Event 2026"
     },
     {
+      "title": "Kopf | Iglu",
+      "image": "/img/Iglu_18.png",
+      "description": "Ein kleines Zuhause aus Eis.\nSelbst der Winter friert hier nicht.\n\nSpielerkopf",
+      "credits": "",
+      "label": "Winter-Kiste 2026"
+    },
+    {
       "title": "Kopf | Laubhaufen",
       "image": "/img/laubhaufen_hk26.png",
       "description": "Gesammelt aus den bunten Blättern eines windigen Herbsttages.\n\nKopf",
@@ -6921,6 +6984,27 @@
       "label": "Epische Kiste 2026"
     },
     {
+      "title": "Kopf | Pinienzapfen",
+      "image": "/img/Pinienzapfen_18.png",
+      "description": "Verborgen unter einer Decke aus Schnee.\nEin kleiner Schatz der Natur.\n\nSpielerkopf",
+      "credits": "",
+      "label": "Winter-Kiste 2026"
+    },
+    {
+      "title": "Kopf | Polarlicht",
+      "image": "/img/Polarlicht_18.png",
+      "description": "Wenn der Himmel in Farben erwacht\nund die Winternacht zum Leben erweckt.\n\nSpielerkopf",
+      "credits": "",
+      "label": "Winter-Kiste 2026"
+    },
+    {
+      "title": "Kopf | Pulverschneeeimer",
+      "image": "/img/Pulverschneeeimer_18.png",
+      "description": "Ein Stück Winter, eingefangen im Eimer.\nNicht zum Auftauen geeignet!\n\nSpielerkopf",
+      "credits": "",
+      "label": "Winter-Kiste 2026"
+    },
+    {
       "title": "Kopf | Rainbow Herz",
       "image": "/img/hdFY3De.png",
       "description": "Glück des Meeres III\nUnendlichkeit V\n\nKopf",
@@ -6933,6 +7017,13 @@
       "description": "Kopf",
       "credits": "",
       "label": "Epische Kiste 2026"
+    },
+    {
+      "title": "Kopf | Schneeball",
+      "image": "/img/Schneeball_18.png",
+      "description": "Klein, kalt und treffsicher.\nDer Beginn jeder Schneeballschlacht.\n\nSpielerkopf",
+      "credits": "",
+      "label": "Winter-Kiste 2026"
     },
     {
       "title": "Kopf | Strandball",
@@ -7305,6 +7396,13 @@
       "label": ""
     },
     {
+      "title": "Maßband",
+      "image": "/img/Maßband_18.png",
+      "description": "Rechtsklick auf Block: Position 1\nLinksklick auf Block: Position 2\nShift + Linksklick: Zurücksetzen\n\nLohenrute",
+      "credits": "",
+      "label": "Winter-Kiste 2026"
+    },
+    {
       "title": "Meereskristall der Ewigen Flut",
       "image": "/img/meereskristall_der_ewigen_flut.png",
       "description": "Wasseraffinität 10-30 (100%) (Verzauberung)\nGlück des Meeres 10-30 (100%) (Verzauberung)\n\nKlicke, um deine zufälligen Verzauberungen/Attribute zu erhalten.\n\nPrismarinkristalle",
@@ -7381,17 +7479,11 @@
       "label": "Supreme-Kiste"
     },
     {
-      "title": "Mobiles CaseOpening",
+      "title": "Mobiles CaseOpening (Kürbislaterne)",
       "image": "/img/Mobiles_CaseOpening_18.png",
       "description": "Glück I\nMobiles CaseOpening für Zocker!\n\nKann einfach platziert werden. Wird zerstört beim Abbauen.\n\nKürbislaterne",
-      "label": "Halloween-Kiste 2026"
-    },
-    {
-      "title": "Mobiles CaseOpening",
-      "image": "/img/Mobiles_CaseOpening_18951.png",
-      "description": "Glück I\nMobiles CaseOpening für Zocker!\n\nKann einfach platziert werden. Wird zerstört beim Abbauen.\n\nSpinnennetz",
       "credits": "",
-      "label": "Halloween-Event 2026"
+      "label": "Halloween-Kiste 2026"
     },
     {
       "title": "Mobiles CaseOpening (Leuchtfeuer)",
@@ -7406,6 +7498,20 @@
       "description": "Glück I\nMobiles CaseOpening für Zocker!\n\nKann einfach platziert werden. Wird zerstört beim Abauen.\n\nSpawner",
       "credits": "",
       "label": "Herbst-Kiste 2026"
+    },
+    {
+      "title": "Mobiles CaseOpening (Spinnennetz)",
+      "image": "/img/Mobiles_CaseOpening_18951.png",
+      "description": "Glück I\nMobiles CaseOpening für Zocker!\n\nKann einfach platziert werden. Wird zerstört beim Abbauen.\n\nSpinnennetz",
+      "credits": "",
+      "label": "Halloween-Event 2026"
+    },
+    {
+      "title": "Mobiles CaseOpening (Zaubertisch)",
+      "image": "/img/Mobiles_CaseOpening_18534.png",
+      "description": "Glück I\nMobiles CaseOpening für Zocker!\n\nKann einfach platziert werden. Wird zerstört beim Abbauen.\n\nZaubertisch",
+      "credits": "",
+      "label": "Winter-Kiste 2026"
     },
     {
       "title": "Moderne Baumeister Picke",
@@ -7855,6 +7961,20 @@
       "label": ""
     },
     {
+      "title": "Partikel-Effekt | Schneeflocke",
+      "image": "/img/Schneeflocke_18.png",
+      "description": "Ein setzbarer Partikel-Effekt\nEffekt: Schneeflocke\n\nSpielerkopf",
+      "credits": "",
+      "label": "Winter-Kiste 2026"
+    },
+    {
+      "title": "Partikel-Effekt | Schneemann",
+      "image": "/img/Schneemann_18.png",
+      "description": "Ein setzbarer Partikel-Effekt\nEffekt: Schneemann\n\nSpielerkopf",
+      "credits": "",
+      "label": "Winter-Kiste 2026"
+    },
+    {
       "title": "Partikel-Effekt | Seelenrad",
       "image": "/img/KnhctH9.png",
       "description": "Du erhältst den Effekt: Seelenrad\nSigniert von AbgegrieftHD am 19.12.2024\n\nKann einfach platziert werden.\nWird mit /removeparticle zerstört.\n\nGelbes Glas",
@@ -7877,6 +7997,20 @@
       "image": "/img/f2tUfSx.png",
       "description": "Du erhältst den Effekt: Vulkan\nSigniert von AbgegrieftHD am 19.12.2024\n\nKann einfach platziert werden.\nWird mit /removeparticle zerstört.\n\nGelbes Glas",
       "label": ""
+    },
+    {
+      "title": "Partikel-Effekt | Weihnachtsbaum",
+      "image": "/img/Weihnachtsbaum_18.png",
+      "description": "Ein setzbarer Partikel-Effekt\nEffekt: Weihnachtsbaum\n\nSpielerkopf",
+      "credits": "",
+      "label": "Winter-Kiste 2026"
+    },
+    {
+      "title": "Partikel-Effekt | Weihnachtsmann",
+      "image": "/img/Weihnachtsmann_18.png",
+      "description": "Ein setzbarer Partikel-Effekt\nEffekt: Weihnachtsmann\n\nSpielerkopf",
+      "credits": "",
+      "label": "Winter-Kiste 2026"
     },
     {
       "title": "Perks | 5 Extra-Herzen Perk",
@@ -8252,6 +8386,27 @@
       "label": "Sommer-Kiste 2026"
     },
     {
+      "title": "Plot-NPC-Skin (Eisengolem)",
+      "image": "/img/Plot-NPC-Skin_(Eisengolem)_18.png",
+      "description": "Schaltet den Skin Eisengolem im Plot-NPC frei.\nSigniert von AbgegrieftHD am 01.12.2026\n\nSpielerkopf",
+      "credits": "",
+      "label": "Winter-Kiste 2026"
+    },
+    {
+      "title": "Plot-NPC-Skin (Schneemann)",
+      "image": "/img/Plot-NPC-Skin_(Schneemann)_18.png",
+      "description": "Schaltet den Skin Schneemann im Plot-NPC frei.\nSigniert von AbgegrieftHD am 01.12.2026\n\nSpielerkopf",
+      "credits": "",
+      "label": "Winter-Kiste 2026"
+    },
+    {
+      "title": "Plot-NPC-Skin (Zombie Dorfbewohner)",
+      "image": "/img/Plot-NPC-Skin_(Zombie_Dorfbewohner)_18.png",
+      "description": "Schaltet den Skin Zombie Dorfbewohner im Plot-NPC frei.\nSigniert von AbgegrieftHD am 01.12.2026\n\nSpielerkopf",
+      "credits": "",
+      "label": "Winter-Kiste 2026"
+    },
+    {
       "title": "Portabler Würfel",
       "image": "/img/qxEpx3G.png",
       "description": "Würfel mit Rechtsklick eine Zufallszahl zwischen 1 und 6.\n\nVerbleibende Haltbarkeit: 1500\n\nKopf",
@@ -8281,6 +8436,13 @@
       "image": "/img/w5Kqegp.png",
       "description": "Glück X\n\nDieses Item schaltet alle Prefixe frei, welche bis zum XX.XX.XXXX existieren!\nNeue Prefixe sind nicht automatisch enthalten.\n\nKopf",
       "label": "Sommer-Kiste 2024"
+    },
+    {
+      "title": "Prefixe | Animierte Frost Farbe",
+      "image": "/img/Animierte_Frost_Farbe_18.png",
+      "description": "Schärfe I\n\nDu erhältst die Animierte Frost Farbe! (Klicken)\nSigniert von AbgegrieftHD am 01.12.2026\n\nSpielerkopf",
+      "credits": "",
+      "label": "Winter-Kiste 2026"
     },
     {
       "title": "Prefixe | Animierte Rainbow Farbe",
@@ -8798,6 +8960,13 @@
       "label": "Winter-Kiste 2024"
     },
     {
+      "title": "Rechte | /boosterevent-Recht",
+      "image": "/img/_boosterevent-Recht_18.png",
+      "description": "Flugdauer: 1\nSchärfe I\n\nAktiviert das /boosterevent Recht per Rechtsklick!\nSigniert von AbgegrieftHD am 01.12.2026\n\nFeuerwerksrakete",
+      "credits": "",
+      "label": "Winter-Kiste 2026"
+    },
+    {
       "title": "Rechte | /clear-Recht",
       "image": "/img/spring_case_clear.png",
       "description": "Schärfe I\n\nAktiviert das /clear Recht per Rechtsklick!\nSigniert von AbgegrieftHD am 11.03.2026\n\nBarriere",
@@ -8864,6 +9033,20 @@
       "label": "Winter-Kiste 2025"
     },
     {
+      "title": "Rechte | +1 /talisman-Slot V2 (Item)",
+      "image": "/img/+1__talisman-Slot_V2_(Item)_18.png",
+      "description": "Schärfe I\n\nAktiviert +1 /talisman-Slot V2 per Rechtsklick!\nWird benötigt ab Slot 8!\nSigniert von AbgegrieftHD am 01.12.2026\n\nGemälde",
+      "credits": "",
+      "label": "Winter-Kiste 2026"
+    },
+    {
+      "title": "Rechte | +1 Auktionshaus-Slot (Item)",
+      "image": "/img/+1_Auktionshaus-Slot_(Item)_18.png",
+      "description": "Schärfe I\n\nAktiviert +1 Auktionshaus-Slot per Rechtsklick!\nSigniert von AbgegrieftHD am 01.12.2026\n\nEichenholzschild",
+      "credits": "",
+      "label": "Winter-Kiste 2026"
+    },
+    {
       "title": "Rechte | +1 Clan-Home (Item)",
       "image": "/img/clan_home_item.png",
       "description": "Aktiviert +1 weiteres Clan-Home per Rechtsklick!\nSigniert von AbgegrieftHD am 01.06.2026\n\nFichtenholztür",
@@ -8887,6 +9070,13 @@
       "image": "/img/yxxu8tp.png",
       "description": "Aktiviert +1 weiteres Hologramm per Rechtsklick!\nSigniert von AbgegrieftHD am 06.12.2023\n\nRüstungsständer",
       "label": "Winter-Kiste 2024"
+    },
+    {
+      "title": "Rechte | +1 Hologramme (Item)",
+      "image": "/img/+1_Hologramme_(Item)_18.png",
+      "description": "Schärfe I\n\nAktiviert +1 Hologramme per Rechtsklick!\nSigniert von AbgegrieftHD am 01.12.2026\n\nRüstungsständer",
+      "credits": "",
+      "label": "Winter-Kiste 2026"
     },
     {
       "title": "Rechte | +1 Homes",
@@ -8940,6 +9130,20 @@
       "label": "Winter-Kiste 2024"
     },
     {
+      "title": "Rechte | Auktionshaus Endzeit festlegen",
+      "image": "/img/Auktionshaus_Endzeit_festlegen_18.png",
+      "description": "Schärfe I\n\nAktiviert das Auktionshaus Endzeit festlegen Recht per Rechtsklick!\nSigniert von AbgegrieftHD am 01.12.2026\n\nKompass",
+      "credits": "",
+      "label": "Winter-Kiste 2026"
+    },
+    {
+      "title": "Rechte | Break-Tränke-Stacken (bis zu 8)",
+      "image": "/img/Break-Tränke-Stacken_(bis_zu_8)_18.png",
+      "description": "Regeneration (00:45)\nSchärfe I\n\n\nAktiviert das Recht, Break-Tränke (bis zu 8) zu stacken per Rechtsklick!\nSigniert von AbgegrieftHD am 01.12.2026\n\nTrank",
+      "credits": "",
+      "label": "Winter-Kiste 2026"
+    },
+    {
       "title": "Rechte | BUNTE-Clan-Tags!",
       "image": "/img/YGBtDUY.png",
       "description": "Du erhältst die bunten Clanfarben für Clantags! (Rechtsklick)\nSigniert von AbgegrieftHD am 23.10.2019\n\nHellgrüner Farbstoff",
@@ -8980,6 +9184,13 @@
       "image": "/img/300fNNJ.png",
       "description": "Schärfe I\n\nGibt das Recht, den Ersteller einer laufenden Auktion zu sehen, per Rechtsklick!\nSigniert von AbgegrieftHD am 13.12.2024\n\nEnderauge",
       "label": "Winter-Kiste 2024"
+    },
+    {
+      "title": "Rechte | Fly-Tränke-Stacken (bis zu 8)",
+      "image": "/img/Fly-Tränke-Stacken_(bis_zu_8)_18.png",
+      "description": "Schnelligkeit (03:00)\n\nAuswirkungen:\n+20 % Geschwindigkeit\nSchärfe I\n\n\nAktiviert das Recht, Fly-Tränke (bis zu 8) zu stacken per Rechtsklick!\nSigniert von AbgegrieftHD am 01.12.2026\n\nTrank",
+      "credits": "",
+      "label": "Winter-Kiste 2026"
     },
     {
       "title": "Rechte | Forcefield Flag",
@@ -9222,6 +9433,13 @@
       "image": "/img/ndsZWWC.png",
       "description": "Glück I\n\nDu erhältst direkt den Supreme-Rang (Klicken)\nSigniert von AbgegrieftHD am 23.05.2024\n\nPinker Farbstoff\n\nSupreme-Kiste",
       "label": "Winter-Kiste 2024"
+    },
+    {
+      "title": "Rechte | Winter Status",
+      "image": "/img/Winter_Status_18.png",
+      "description": "Schärfe I\n\nDu erhälst das Winter Status Preset per Rechtsklick!\nSigniert von AbgegrieftHD am 01.12.2026\n\nPackeis",
+      "credits": "",
+      "label": "Winter-Kiste 2026"
     },
     {
       "title": "Redstone-Fackel (verzaubert)",
@@ -10268,6 +10486,13 @@
       "label": "Herbst-Kiste 2026"
     },
     {
+      "title": "Suffix | Winter-Suffix",
+      "image": "/img/Winter-Suffix_18.png",
+      "description": "Schärfe I\n\nAktiviert den Winter-Suffix in /suffix per Rechtsklick\nSigniert von AbgegrieftHD am 01.12.2026\n\nSchneeball",
+      "credits": "",
+      "label": "Winter-Kiste 2026"
+    },
+    {
       "title": "Sword (LuckyBlock Schwert)",
       "image": "/img/ZJ33y87.png",
       "description": "Schärfe III\nRückstoß III\nVerbrennung V\n\nDiamantschwert",
@@ -10593,10 +10818,24 @@
       "label": "Herbst-Kiste 2026"
     },
     {
+      "title": "Unendliches TNT",
+      "image": "/img/Unendliches_TNT_18.png",
+      "description": "Sprengradius: 10\nWird beim Platzieren nicht verbraucht.\n\nTNT",
+      "credits": "",
+      "label": "Winter-Kiste 2026"
+    },
+    {
       "title": "Untertan-Siegel",
       "image": "/img/IzySlqd.png",
       "description": "Bann V\nDornen II\nSchutz IV\nStärke V\n\nUntertan von AdminEvil\nSigniert von AdminEvil am 13.11.2018\n\nFeuerkugel",
       "label": "AdminEvil-Item"
+    },
+    {
+      "title": "Unzerstörbarkeit-Token (diesmal 3-malig)",
+      "image": "/img/Unzerstörbarkeit-Token_(diesmal_3-malig)_18.png",
+      "description": "Schärfe I\n\nGibt dir einen Unzerstörbarkeit-Token per Rechtsklick!\nSigniert von AbgegrieftHD am 01.12.2026\n\nObsidian",
+      "credits": "",
+      "label": "Winter-Kiste 2026"
     },
     {
       "title": "Uralter Fluchschädel",
@@ -10761,6 +11000,13 @@
       "label": "Herbst-Kiste 2026"
     },
     {
+      "title": "Weihnachts-Abge",
+      "image": "/img/Weihnachts-Abge_18.png",
+      "description": "Glück III\n\nDas gesamte GrieferGames-TEAM wünscht schöne Festtage!\nSigniert von Owner | AbgegrieftHD am 24.12.2026\n\nSpielerkopf",
+      "credits": "",
+      "label": "Adventskalender 2026"
+    },
+    {
       "title": "Weihnachtskopf",
       "image": "/img/yVJMF2j.png",
       "description": "Frohe Weihnachten!\nSigniert von AbgegrieftHD am 06.11.2018\n\nKopf",
@@ -10796,6 +11042,13 @@
       "description": "Funktion: Reaktiviert kampfunfähige Begleiter!\nHinweis: Einmalig verwendbar\n\nVerzauberter Goldener Apfel",
       "credits": "",
       "label": "Taschenmonster-Prefix-Kiste 2026"
+    },
+    {
+      "title": "Winter-Spawner",
+      "image": "/img/11_Winter-Spawner_11_18.png",
+      "description": "Unendlichkeit\n\nDieser Spawner erschafft Monster / Tiere doppelt so schnell!\nPerfekt, um Wither-Skelette im Nether zu farmen!\n\nBenutze Spawn‐Ei:\n Legt Kreaturentyp fest\n\nSpawner",
+      "credits": "",
+      "label": "Winter-Kiste 2026"
     },
     {
       "title": "Witherkopf",
@@ -10986,9 +11239,10 @@
       "label": ""
     },
     {
-      "title": "Zauberwald | Nebenkünstler-Trophäe",
+      "title": "Zauberwald | Nebelkünstler-Trophäe",
       "image": "/img/JeKapeW.png",
       "description": "Plünderung V\nGlück V\n\nKopf",
+      "credits": "",
       "label": ""
     },
     {
@@ -11183,6 +11437,13 @@
       "label": "Swap-Token 2026"
     },
     {
+      "title": "/kopf-Token",
+      "image": "/img/_kopf-Token_Cloud.png",
+      "description": "Mit einem Kopf-Token kannst du ein weiteres\nMal, /kopf verwenden.\n\nBenötigt /kopf Rechte\n\nBenutzen, um einen Kopf-Token gutzuschreiben.\n\nAuf dem Kopf:\n+2 Rüstung\n\nKupferhelm",
+      "credits": "",
+      "label": "Weihnachtskiste 2026"
+    },
+    {
       "title": "☠ Alle Halloween Prefixe",
       "image": "/img/☠_Alle_Halloween_Prefixe_Cloud.png",
       "description": "Schaltet alle Halloween-Prefixe frei, die es\nbis Halloween 2026 gab.\n\nBenutzen, um alle Halloween-Prefixe freizuschalten.\n\nGeschnitzter Kürbis",
@@ -11193,6 +11454,13 @@
       "image": "/img/☠_Halloween_Farbverlauf_2026_Cloud.png",
       "description": "Flamme\n\nVorschau: Server ┃ GrieferGames\n \nDu erhältst den ☠ Halloween Farbverlauf 2026! (Klicken)\nSigniert von Server ┃ GrieferGames am 27.10.2026\n\nGeschnitzter Kürbis",
       "label": "Halloween-Kiste 2026"
+    },
+    {
+      "title": "✦ Weihnachtskiste 2026 ✦ zum Verschenken",
+      "image": "/img/✦_Weihnachtskiste_2026_✦_zum_Verschenken_Cloud.png",
+      "description": "§-Löse diesen Gegenstand ein, um eine\n✦ Weihnachtskiste 2026 ✦ zu erhalten.\n\nRote Shulker-Kiste",
+      "credits": "",
+      "label": "Weihnachtskiste 2026"
     },
     {
       "title": "❦ Halloween Angel ❦",
@@ -11503,6 +11771,18 @@
       "description": "Haltbarkeit enchantment.level.1000\nSchutz I\nBehutsamkeit X\nStärke enchantment.level.100\n\n(i) Historisches Sammelset\n\nKeks",
       "credits": "",
       "label": "10 Jahre GrieferGames"
+    },
+    {
+      "title": "10x ✦ Weihnachtskiste 2026 ✦ zum Verschenken",
+      "image": "/img/10x_✦_Weihnachtskiste_2026_✦_zum_Verschenken_Cloud.png",
+      "description": "Löse diesen Gegenstand ein, um\n10x ✦ Weihnachtskiste 2026 ✦ zu erhalten.\n\nRote Shulker-Kiste",
+      "label": "Weihnachtskiste 2026"
+    },
+    {
+      "title": "20.000 Kristalle-Paket",
+      "image": "/img/20.000_Kristalle-Paket_Cloud.png",
+      "description": "Du erhältst 20.000 Kristalle.\n\nGroße Amethystknospe",
+      "label": "Weihnachtskiste 2026"
     },
     {
       "title": "26.3 Blöcke",
@@ -12650,6 +12930,12 @@
       "label": "Sommer-Kiste 2025"
     },
     {
+      "title": "Candy Bow",
+      "image": "/img/Candy_Bow_Cloud.png",
+      "description": "Unendlichkeit 1-1 (50%)\nReparatur 1-1 (25%)\nFluch des Reparaturverlusts 1-1 (75%)\n \nDieser Bogen verschießt Candys statt Pfeile.\nAber auch tief fliegende Candys machen Schaden!\n\nBogen",
+      "label": "Weihnachtskiste 2026"
+    },
+    {
       "title": "CardfireGlücksschwert",
       "image": "/img/AQaSlnU.png",
       "description": "Bann V\nRückstoß 4-10 (75%)\nPlünderung 4-8 (100%)\nVerbrennung 4-10 (50%)\nSchwungkraft 5-8 (100%)\nSchärfe 6-12 (100%)\nHaltbarkeit 6-12 (100%)\nWer spielt, verbrennt!\n\nSchwert",
@@ -12688,6 +12974,12 @@
       "image": "/img/Case-Opening_Cloud.png",
       "description": "Platziere diese Kiste auf deinem\nGrundstück, wenn du mit dem Case-Opening\nspielen möchtest.\n\nWird beim Abbauen zerstört.\n\nSchwarzes Glas",
       "label": "Halloween-Kiste 2026"
+    },
+    {
+      "title": "Case-Opening",
+      "image": "/img/Case-Opening_Cloud788.png",
+      "description": "Platziere diese Kiste auf deinem\nGrundstück, wenn du mit dem Case-Opening\nspielen möchtest.\n\nWird beim Abbauen zerstört.\n\nRote Shulker-Kiste",
+      "label": "Weihnachtskiste 2026"
     },
     {
       "title": "Case-Opening Blöcke",
@@ -12794,6 +13086,12 @@
       "description": "Fluch der Macht\n\nMaultier Spawn Ei",
       "credits": "",
       "label": "StarWars-Kiste 2026"
+    },
+    {
+      "title": "Das legendäre Weihnachtsentchen",
+      "image": "/img/Das_legendäre_Weihnachtsentchen_Cloud.png",
+      "description": "Verbrennung X\nHaltbarkeit X\n \nMit Liebe signiert. Gegen meinen Willen serviert.\nSigniert von SrContent ┃ EntchenBuilds am 01.12.2026\n\nGebratenes Hühnchen",
+      "label": "Weihnachtskiste 2026"
     },
     {
       "title": "Dein eigener Kopf",
@@ -13161,6 +13459,12 @@
       "image": "/img/6NZ4ggg.png",
       "description": "Blaues Eis",
       "label": ""
+    },
+    {
+      "title": "Eisbären-Spawn-Ei",
+      "image": "/img/Eisbären-Spawn-Ei_Cloud.png",
+      "description": "Eisbären-Spawn-Ei",
+      "label": "Weihnachtskiste 2026"
     },
     {
       "title": "Eisengolem-Spawn-Ei",
@@ -14491,6 +14795,13 @@
       "label": "Herbst-Kiste 2026"
     },
     {
+      "title": "Ewiges Community-Eis",
+      "image": "/img/Ewiges_Community-Eis_Cloud.png",
+      "description": "Schutz IV\nUnendlichkeit\n\nUnschmelzbar - wie der Zusammenhalt in der Community!\nSigniert von jedem GrieferGames-Spieler am 24.12.2026\n\nPackeis",
+      "credits": "",
+      "label": "Adventskalender 2026"
+    },
+    {
       "title": "Exklusive GrieferGames-Tasse",
       "image": "/img/Wz5YA76.png",
       "description": "Unendlichkeit I\n\nDieses Item erstellt dir einen exklusiven Code für eine gratis GrieferGames-Tasse.\nStatus: Verbraucht / Unbenutzt\nSigniert von AbgegrieftHD am 31.07.2024\n\nBlumentopf",
@@ -14720,6 +15031,12 @@
       "label": "Winter-Kiste 2024"
     },
     {
+      "title": "Frost-Effekt",
+      "image": "/img/Frost-Effekt_Cloud.png",
+      "description": "Macht deinen Prefix frostig.\nAchtung: Es wird auch die Farbe verändert.\nBenutzen, um den Frost-Prefix-Effekt freizuschalten-\n\nBlaueis",
+      "label": "Weihnachtskiste 2026"
+    },
+    {
       "title": "Frost-Flügel",
       "image": "/img/E1Z7Qs2.png",
       "description": "Haltbarkeit III\nReparatur\nKosmetisches Rückenaccessoires\nNutze es in der Offhand\n\nSchild",
@@ -14880,6 +15197,12 @@
       "label": ""
     },
     {
+      "title": "Geschenk",
+      "image": "/img/Geschenk_Cloud.png",
+      "description": "Dieses Geschenk ist von Guentvin eingepackt worden.\nBenutze das Geschenk, um es zu öffnen.\n\nLederner Rossharnisch",
+      "label": ""
+    },
+    {
       "title": "Geschenk der Prüfungskammer",
       "image": "/img/TRWRG3p.png",
       "description": "Durchbruch III\n\nEssenz uralter Prüfungen und dem Flüstern besiegter Legenden.\nUnheilvoller Trank",
@@ -14890,6 +15213,18 @@
       "image": "/img/9HyDICx.png",
       "description": "Kosmetischer Hut\nNutze es in cosmetics als Kopfteil\n\nPapier",
       "label": "Swap-Token 2024"
+    },
+    {
+      "title": "Geschenkebringer",
+      "image": "/img/Geschenkebringer_Cloud.png",
+      "description": "Plünderung 4-8 (100%)\nReparatur 1-1 (25%)\nFluch des Reparaturverlusts 1-1 (75%)\nSchwungkraft 3-7 (100%)\nSchärfe 6-12 (100%)\nHaltbarkeit 3-11 (100%)\n \n+0.2-0.4 Angriffsgeschwindigkeit (75%)\n\nIn der Haupthand:\n 8 Angriffsschaden\n 1.6 Angriffsgeschwindigkeit\n\nNetheritschwert",
+      "label": "Weihnachtskiste 2026"
+    },
+    {
+      "title": "Geschenkpapier",
+      "image": "/img/Geschenkpapier_Cloud.png",
+      "description": "§-Nutze das Geschenkpapier im Amboss auf dem 2. Slot\nUm das Item im 1. Slot als Geschenk zu verpacken.\n\nTipp: Du kannst das Textfeld nutzen, um einen Namen auf das \nGeschenk zu schreiben.\n \n§-Preis: 100 $\n \nKlicke, um den Gegenstand zu kaufen.\n\nLederner Rossharnisch",
+      "label": ""
     },
     {
       "title": "Gestärkte Axt",
@@ -18098,6 +18433,24 @@
       "label": "Sommer-Kiste 2026"
     },
     {
+      "title": "Orgelkoralle",
+      "image": "/img/Orgelkoralle_Cloud.png",
+      "description": "Glück des Meeres II\n\nOrgelkoralle",
+      "label": "Weihnachtskiste 2026"
+    },
+    {
+      "title": "Orgelkorallenblock",
+      "image": "/img/Orgelkorallenblock_Cloud.png",
+      "description": "Glück des Meeres I\n\nOrgelkorallenblock",
+      "label": "Weihnachtskiste 2026"
+    },
+    {
+      "title": "Orgelkorallenfächer",
+      "image": "/img/Orgelkorallenfächer_Cloud.png",
+      "description": "Glück des Meeres III\n\nOrgelkorallenfächer",
+      "label": "Weihnachtskiste 2026"
+    },
+    {
       "title": "Osterhasen-Spawn-Ei (Glück 1)",
       "image": "/img/Sa3OaME.png",
       "description": "Glück I\n\nKaninchen-Spawn-Ei",
@@ -18264,6 +18617,18 @@
       "description": "Färbbarer Ballon\nNutze es in /cosmetics als Ballon\n\nLederner Rossharnisch",
       "credits": "",
       "label": "Swap-Token 2026"
+    },
+    {
+      "title": "Partikel: Konfetti",
+      "image": "/img/Partikel__Konfetti_Cloud.png",
+      "description": "Dieser Partikeleffekt kann auf deinem Grundstück platziert werden.\nEffekt: Partikel: Konfetti\n\nDer Effekt kann nicht wieder abgebaut werden.\n\nKonstruktionsleere",
+      "label": "Weihnachtskiste 2026"
+    },
+    {
+      "title": "Partikel: Schneesturm",
+      "image": "/img/Partikel__Schneesturm_Cloud.png",
+      "description": "Dieser Partikeleffekt kann auf deinem Grundstück platziert werden.\nEffekt: Partikel: Schneesturm\n\nDer Effekt kann nicht wieder abgebaut werden.\n\nKonstruktionsleere",
+      "label": "Weihnachtskiste 2026"
     },
     {
       "title": "Perks | Geschwindigkeit (2025er Jahresperk)",
@@ -18648,6 +19013,18 @@
       "label": "Halloween-Event 2026"
     },
     {
+      "title": "Plot-NPC-Skin: Kleiner Lebkuchenmann",
+      "image": "/img/Plot-NPC-Skin__Kleiner_Lebkuchenmann_Cloud.png",
+      "description": "Mit diesem Item schaltest du den folgenden Skin\nzur Verwendung in deinen PlotNPCs frei:\nPlot-NPC-Skin: Kleiner Lebkuchenmann\n \nBenutzen, um den Skin für dich freizuschalten.\n\nJuwelen-Töpferscherbe",
+      "label": "Weihnachtskiste 2026"
+    },
+    {
+      "title": "Plot-NPC-Skin: Kleiner Weihnachtself",
+      "image": "/img/Plot-NPC-Skin__Kleiner_Weihnachtself_Cloud.png",
+      "description": "Mit diesem Item schaltest du den folgenden Skin\nzur Verwendung in deinen PlotNPCs frei:\nPlot-NPC-Skin: Kleiner Weihnachtself\n \nBenutzen, um den Skin für dich freizuschalten.\n\nSchnaub-Töpferscherbe",
+      "label": "Weihnachtskiste 2026"
+    },
+    {
       "title": "Plot-NPC-Skin: Knochenspinne",
       "image": "/img/Plot-NPC-Skin__Knochenspinne_Cloud.png",
       "description": "Mit diesem Item schaltest du den folgenden Skin\nzur Verwendung in deinen PlotNPCs frei:\nPlot-NPC-Skin: Knochenspinne\n \nBenutzen, um den Skin für dich freizuschalten.\n\nJuwelen-Töpferscherbe",
@@ -18667,6 +19044,12 @@
       "label": "Halloween-Kiste 2026"
     },
     {
+      "title": "Plot-NPC-Skin: Weihnachtskeks-Händlerin",
+      "image": "/img/Plot-NPC-Skin__Weihnachtskeks-Händlerin_Cloud.png",
+      "description": "Mit diesem Item schaltest du den folgenden Skin\nzur Verwendung in deinen PlotNPCs frei:\nPlot-NPC-Skin: Weihnachtskeks-Händlerin\n \nBenutzen, um den Skin für dich freizuschalten.\n\nEntdecker-Töpferscherbe",
+      "label": "Weihnachtskiste 2026"
+    },
+    {
       "title": "Plot-Titel-Recht",
       "image": "/img/Plot-Titel-Recht_Cloud.png",
       "description": "Ermöglicht das Setzen eines eigenen Plot-Titels\nmit /p flag set plot-title Text auf den \neigenen Grundstücken.\n\nBenutzen, um das Recht einzulösen.\n\nBlasseichenholzschild",
@@ -18678,6 +19061,13 @@
       "description": "Plünderer Spawn Ei",
       "credits": "",
       "label": "Herbst-Kiste 2026"
+    },
+    {
+      "title": "Polarfuchs-Spawn-Ei",
+      "image": "/img/§-Polarfuchs-Spawn-Ei_Cloud.png",
+      "description": "Fuchs-Spawn-Ei",
+      "credits": "",
+      "label": "Weihnachtskiste 2026"
     },
     {
       "title": "Polly-Spawn-Ei (Glück 1)",
@@ -19113,6 +19503,13 @@
       "label": ""
     },
     {
+      "title": "Prefixe | Weihnachtswichtel Farbverlauf",
+      "image": "/img/Weihnachtswichtel_Farbverlauf_Cloud.png",
+      "description": "Unendlichkeit\n\nVorschau: Server ┃ GrieferGames\n \nDu erhältst den Weihnachtswichtel Farbverlauf! (Klicken)\nSigniert von Server ┃ GrieferGames am 27.11.2026\n\nFichtennadeln",
+      "credits": "",
+      "label": "Weihnachtskiste 2026"
+    },
+    {
       "title": "Prefixe | Weinrote Farbe",
       "image": "/img/1vApERd.png",
       "description": "Vorschau: Server | GrieferGames\n\nDu erhältst den Weinrote Farbe! (Klicken)\nSigniert von Server | GrieferGames am XX.XX.XXXX\n\nRoter Beton",
@@ -19195,6 +19592,12 @@
       "image": "/img/uMNctzz.png",
       "description": "Rand-Effekt\n\nKonstruktionsleere\n\nInteragiere mit deinem Grundstück, um den Rand-Effekt anzuwenden.\n\nBarriere",
       "label": ""
+    },
+    {
+      "title": "Rand-Effekt",
+      "image": "/img/Rand-Effekt_Cloud.png",
+      "description": "Rand-Effekt\n \n➤ Konstruktionsleere\n \n§-Interagiere mit deinem Grundstück, um den Rand-Effekt anzuwenden.\n\nBarriere",
+      "label": "Weihnachtskiste 2026"
     },
     {
       "title": "Rechte  | Plot-Pay-All Rechte",
@@ -19699,6 +20102,24 @@
       "label": "Swap-Token 2024"
     },
     {
+      "title": "Santas Elytra",
+      "image": "/img/Santas_Elytra_Cloud.png",
+      "description": "Schutz V\nHaltbarkeit V\nReparatur\n+2.0-4.0 Rüstungshärte (100%)\n+8.0-12.0 Standfestigkeit (100%)\n+6.0-10.0 Rüstung (100%)\n\nElytren",
+      "label": "Weihnachtskiste 2026"
+    },
+    {
+      "title": "Santas Outfit",
+      "image": "/img/Santas_Outfit_Cloud.png",
+      "description": "1× xmas2026.armor.title\n1× xmas2026.armor.title\n1× xmas2026.armor.title\n1× xmas2026.armor.title\n\nRote Shulker-Kiste",
+      "label": "Weihnachtskiste 2026"
+    },
+    {
+      "title": "Santas Schlitten",
+      "image": "/img/Santas_Schlitten_Cloud.png",
+      "description": "Dekoration\n(Wiederabbaubar ggf. /breakblock benutzen)\n \n§-Preis: 2500 $\n \n§-Rechtsklicke, um die möglichen Inhalte zu sehen.\n\nBarriere",
+      "label": ""
+    },
+    {
       "title": "Sarg",
       "image": "/img/1h6f0xP.png",
       "description": "Nicht öffnen, der Inhalt schläft nicht fest.",
@@ -19826,6 +20247,12 @@
       "image": "/img/5NvRrvw.png",
       "description": "Schreiter Spawn Ei",
       "label": "Sommer-Kiste 2025"
+    },
+    {
+      "title": "Schwefelwürfel-Spawn-Ei",
+      "image": "/img/Schwefelwürfel-Spawn-Ei_Cloud.png",
+      "description": "Glück I\n\nSchwefelwürfel-Spawn-Ei",
+      "label": "Weihnachtskiste 2026"
     },
     {
       "title": "Schweine-Spawn-Ei",
@@ -19957,6 +20384,12 @@
       "image": "/img/KDVczVM.png",
       "description": "Hiermit kannst du dir ein Grundstück auf einem Spawn-Server claimen.\nKlicke auf einem freien Spawn-Grundstück, um diesen einzulösen.\n\nEichensetzling",
       "label": ""
+    },
+    {
+      "title": "Spawn-GS-Gutschein (ab 3. Reihe)",
+      "image": "/img/Spawn-GS-Gutschein_(ab_3._Reihe)_Cloud.png",
+      "description": "Hiermit kannst du dir ein Grundstück auf einem Spawn-Server\nab der 3. Reihe vom Spawn claimen.\nKlicke auf einem freien Spawn-Grundstück, um diesen einzulösen.\n\nBirkensetzling",
+      "label": "Weihnachtskiste 2026"
     },
     {
       "title": "Spawner-Drachenei",
@@ -20106,11 +20539,25 @@
       "label": "Frühlings-Kiste 2025"
     },
     {
+      "title": "Stab der Bescherung",
+      "image": "/img/§-Stab_der_Bescherung_Cloud.png",
+      "description": "Rückstoß III\nJeder Treffer verteilt eine kleine Bescherung!\n\nStock",
+      "credits": "",
+      "label": "Weihnachtskiste 2026"
+    },
+    {
       "title": "Stab der Lagune",
       "image": "/img/lagoon_staff.png",
       "description": "Hält Kreaturen automatisch auf Abstand.\nMobaura-Talisman\n\nStock",
       "credits": "",
       "label": "Sommer-Kiste 2026"
+    },
+    {
+      "title": "Stab des Nordpols",
+      "image": "/img/§-Stab_des_Nordpols_Cloud.png",
+      "description": "Direkt aus Santas Eiswerkstatt.\n\nEndstab",
+      "credits": "",
+      "label": "Weihnachtskiste 2026"
     },
     {
       "title": "StarWars | Ballons",
@@ -20205,11 +20652,64 @@
       "label": "Winter-Kiste 2024"
     },
     {
+      "title": "Suffix | Geschenk-Suffix",
+      "image": "/img/§-Geschenk-Suffix_Cloud.png",
+      "description": "Dieses Item aktiviert dir den Geschenk-Suffix.\nNutze /suffix, um deine sichtbaren Suffixe zu wählen.\nDauer: 3 Monate\n\nBenutzen, um den Suffix einzulösen\n\nMauerung-Bannervorlage",
+      "credits": "",
+      "label": "Weihnachtskiste 2026"
+    },
+    {
+      "title": "Suffix | Lebkuchenmann-Suffix",
+      "image": "/img/Lebkuchenmann-Suffix_Cloud.png",
+      "description": "Dieses Item aktiviert dir den Lebkuchenmann-Suffix.\nNutze /suffix, um deine sichtbaren Suffixe zu wählen.\nDauer: 3 Monate\n\nBenutzen, um den Suffix einzulösen\n\nMauerung-Bannervorlage",
+      "credits": "",
+      "label": "Weihnachtskiste 2026"
+    },
+    {
+      "title": "Suffix | Schneeflocke-Suffix",
+      "image": "/img/§-Schneeflocke-Suffix_Cloud.png",
+      "description": "Dieses Item aktiviert dir den Schneeflocke-Suffix.\nNutze /suffix, um deine sichtbaren Suffixe zu wählen.\nDauer: Permanent\n\nBenutzen, um den Suffix einzulösen\n\nMauerung-Bannervorlage",
+      "credits": "",
+      "label": "Weihnachtskiste 2026"
+    },
+    {
+      "title": "Suffix | Weihnachtsbaum-Suffix",
+      "image": "/img/§-Weihnachtsbaum-Suffix_Cloud.png",
+      "description": "Dieses Item aktiviert dir den Weihnachtsbaum-Suffix.\nNutze /suffix, um deine sichtbaren Suffixe zu wählen.\nDauer: 3 Monate\n\nBenutzen, um den Suffix einzulösen\n\nMauerung-Bannervorlage",
+      "credits": "",
+      "label": "Weihnachtskiste 2026"
+    },
+    {
+      "title": "Suffix | ZuckerStange-Suffix",
+      "image": "/img/§-ZuckerStange-Suffix_Cloud.png",
+      "description": "Dieses Item aktiviert dir den ZuckerStange-Suffix.\nNutze /suffix, um deine sichtbaren Suffixe zu wählen.\nDauer: 3 Monate\n\nBenutzen, um den Suffix einzulösen\n\nMauerung-Bannervorlage",
+      "credits": "",
+      "label": "Weihnachtskiste 2026"
+    },
+    {
       "title": "Sumpfskelett-Spawn-Ei",
       "image": "/img/SXE9Ysq.png",
       "description": "Sumpfskelett-Spawn-Ei",
       "credits": "",
       "label": "Herbst-Kiste 2025"
+    },
+    {
+      "title": "Super Tannenbaumaxt",
+      "image": "/img/Super_Tannenbaumaxt_Cloud.png",
+      "description": "Effizienz V\nTreue I\nHaltbarkeit V\nFluch des Reparaturverlusts\n§- \nDas Profi-Werkzeug für echte Holzfäller.\n\nIn der Haupthand:\n 9 Angriffsschaden\n 0.8 Angriffsgeschwindigkeit\n+26 Abbaueffizienz\n\nKupferaxt",
+      "label": "Weihnachtskiste 2026"
+    },
+    {
+      "title": "Super Weihnachtsschaufel",
+      "image": "/img/Super_Weihnachtsschaufel_Cloud.png",
+      "description": "Effizienz V\nHaltbarkeit V\nUnendlichkeit V\nFluch des Reparaturverlusts\n\nDieses Werkzeug baut einen 5x5-Bereich ab.\n\nIn der Haupthand:\n 3.5 Angriffsschaden\n 1 Angriffsgeschwindigkeit\n+26 Abbaueffizienz\n\nKupferschaufel",
+      "label": "Weihnachtskiste 2026"
+    },
+    {
+      "title": "Super Weihnachtsspitzhacke",
+      "image": "/img/Super_Weihnachtsspitzhacke_Cloud.png",
+      "description": "Effizienz V\nHaltbarkeit V\nUnendlichkeit V\nFluch des Reparaturverlusts\n\nDieses Werkzeug baut einen 5x5-Bereich ab.\n\nIn der Haupthand:\n 3 Angriffsschaden\n 1.2 Angriffsgeschwindigkeit\n+26 Abbaueffizienz\n\nKupferspitzhacke",
+      "label": "Weihnachtskiste 2026"
     },
     {
       "title": "Super-Axt",
@@ -20569,6 +21069,12 @@
       "label": "Frühlings-Kiste 2025"
     },
     {
+      "title": "Transmog-Vorlage",
+      "image": "/img/Transmog-Vorlage_Cloud.png",
+      "description": "Transmog-Vorlage für eine Elytra\n\nPapier",
+      "label": "Weihnachtskiste 2026"
+    },
+    {
       "title": "Tropenfisch-Spawn-Ei",
       "image": "/img/UHEv9Qc.png",
       "description": "Tropenfisch-Spawn-Ei",
@@ -20654,6 +21160,12 @@
       "label": "Herbst-Kiste 2026"
     },
     {
+      "title": "Unendlicher Milcheimer",
+      "image": "/img/Unendlicher_Milcheimer_Cloud.png",
+      "description": "Unendlichkeit\n\nMilcheimer",
+      "label": "Weihnachtskiste 2026"
+    },
+    {
       "title": "Unendlicher Pulverschneeeimer",
       "image": "/img/zQQREH0.png",
       "description": "Unendlichkeit \n\nPulverschnee Eimer",
@@ -20665,6 +21177,12 @@
       "image": "/img/hWpBU2F.png",
       "description": "Unendlichkeit\n\nWassereimer",
       "label": ""
+    },
+    {
+      "title": "Unendliches Feuerzeug",
+      "image": "/img/Unendliches_Feuerzeug_Cloud.png",
+      "description": "Unendlichkeit\nUnzerstörbar\n\nFeuerzeug",
+      "label": "Weihnachtskiste 2026"
     },
     {
       "title": "Unendliches Lager - Display-Aktivierung",
@@ -20951,6 +21469,13 @@
       "label": "Winter-Kiste 2025"
     },
     {
+      "title": "Weihnachts-Abge",
+      "image": "/img/Weihnachts-Abge_Cloud.png",
+      "description": "Glück III\n\nDas gesamte GrieferGames-TEAM wünscht schöne Festtage!\nSigniert von Owner | AbgegrieftHD am 24.12.2026\n\nSpielerkopf",
+      "credits": "",
+      "label": "Adventskalender 2026"
+    },
+    {
       "title": "Weihnachts-Mütze",
       "image": "/img/980nL30.png",
       "description": "Kosmetischer Hut\nNutze es in cosmetics als Kopfteil\n\nPapier",
@@ -20971,6 +21496,31 @@
       "label": ""
     },
     {
+      "title": "Weihnachtselytra",
+      "image": "/img/Weihnachtselytra_Cloud.png",
+      "description": "Haltbarkeit V\nReparatur\n\nElytren",
+      "label": "Weihnachtskiste 2026"
+    },
+    {
+      "title": "Weihnachtselytra für Einsteiger",
+      "image": "/img/Weihnachtselytra_für_Einsteiger_Cloud.png",
+      "description": "Haltbarkeit V\nFluch des Reparaturverlusts\n\nElytren",
+      "label": "Weihnachtskiste 2026"
+    },
+    {
+      "title": "Weihnachtselytra für Einsteiger",
+      "image": "/img/Weihnachtselytra_für_Einsteiger_Cloud066.png",
+      "description": "Schutz V\nHaltbarkeit V\nFluch des Reparaturverlusts\n\nElytren",
+      "label": "Weihnachtskiste 2026"
+    },
+    {
+      "title": "Weihnachtsfotos Booster-Pack",
+      "image": "/img/Weihnachtsfotos_Booster-Pack_Cloud.png",
+      "description": "Enthält 5 zufällige Karten aus dem Set\nWeihnachtsfotos\n \nBenutze das Booster-Pack, um es zu öffnen.\n \nBuch",
+      "credits": "",
+      "label": "Adventskalender 2026"
+    },
+    {
       "title": "Weihnachtsgeschenk zum Verschenken",
       "image": "/img/u7ulpNR.png",
       "description": "Glück I\n\nHellgrün glasierte Keramik",
@@ -20983,6 +21533,82 @@
       "label": "Winter-Kiste 2024"
     },
     {
+      "title": "Weihnachtskeks Creeper",
+      "image": "/img/Weihnachtskeks_Creeper_Cloud.png",
+      "description": "Verbinde die 9 Weihnachtskekse, um sie\nzu einem Lebkuchenhaus zusammenzusetzen.\n\nKeks",
+      "label": "Weihnachtskiste 2026"
+    },
+    {
+      "title": "Weihnachtskeks Dorfbewohner",
+      "image": "/img/Weihnachtskeks_Dorfbewohner_Cloud.png",
+      "description": "Verbinde die 9 Weihnachtskekse, um sie\nzu einem Lebkuchenhaus zusammenzusetzen.\n\nKeks",
+      "label": "Weihnachtskiste 2026"
+    },
+    {
+      "title": "Weihnachtskeks Huhn",
+      "image": "/img/§-Weihnachtskeks_Huhn_Cloud.png",
+      "description": "Verbinde die 9 Weihnachtskekse, um sie\nzu einem Lebkuchenhaus zusammenzusetzen.\n\nKeks",
+      "credits": "",
+      "label": "Weihnachtskiste 2026"
+    },
+    {
+      "title": "Weihnachtskeks Kuh",
+      "image": "/img/Weihnachtskeks_Kuh_Cloud.png",
+      "description": "Verbinde die 9 Weihnachtskekse, um sie\nzu einem Lebkuchenhaus zusammenzusetzen.\n\nKeks",
+      "label": "Weihnachtskiste 2026"
+    },
+    {
+      "title": "Weihnachtskeks Kupfergolem",
+      "image": "/img/Weihnachtskeks_Kupfergolem_Cloud.png",
+      "description": "Verbinde die 9 Weihnachtskekse, um sie\nzu einem Lebkuchenhaus zusammenzusetzen.\n\nKeks",
+      "label": "Weihnachtskiste 2026"
+    },
+    {
+      "title": "Weihnachtskeks Schneemann",
+      "image": "/img/Weihnachtskeks_Schneemann_Cloud.png",
+      "description": "Verbinde die 9 Weihnachtskekse, um sie\nzu einem Lebkuchenhaus zusammenzusetzen.\n\nKeks",
+      "label": ""
+    },
+    {
+      "title": "Weihnachtskeks Schneemann",
+      "image": "/img/Weihnachtskeks_Schneemann_Cloud641.png",
+      "description": "Verbinde die 9 Weihnachtskekse, um sie\nzu einem Lebkuchenhaus zusammenzusetzen.\n\nKeks",
+      "credits": "",
+      "label": "Adventskalender 2026"
+    },
+    {
+      "title": "Weihnachtskeks Skelett",
+      "image": "/img/Weihnachtskeks_Skelett_Cloud.png",
+      "description": "Verbinde die 9 Weihnachtskekse, um sie\nzu einem Lebkuchenhaus zusammenzusetzen.\n\nKeks",
+      "label": "Weihnachtskiste 2026"
+    },
+    {
+      "title": "Weihnachtskeks Tintenfisch",
+      "image": "/img/§-Weihnachtskeks_Tintenfisch_Cloud.png",
+      "description": "Verbinde die 9 Weihnachtskekse, um sie\nzu einem Lebkuchenhaus zusammenzusetzen.\n\nKeks",
+      "credits": "",
+      "label": "Weihnachtskiste 2026"
+    },
+    {
+      "title": "Weihnachtskeks Zombie",
+      "image": "/img/§-Weihnachtskeks_Zombie_Cloud.png",
+      "description": "Verbinde die 9 Weihnachtskekse, um sie\nzu einem Lebkuchenhaus zusammenzusetzen.\n\nKeks",
+      "credits": "",
+      "label": "Weihnachtskiste 2026"
+    },
+    {
+      "title": "Weihnachtsmann-Spawn-Ei",
+      "image": "/img/Weihnachtsmann-Spawn-Ei_Cloud.png",
+      "description": "Glück I\n\nMooshroom-Spawn-Ei",
+      "label": "Weihnachtskiste 2026"
+    },
+    {
+      "title": "Weihnachtsmuffel-Hut",
+      "image": "/img/Weihnachtsmuffel-Hut_Cloud.png",
+      "description": "Schärfe 1\n\nPapier",
+      "label": "Weihnachtskiste 2026"
+    },
+    {
       "title": "Weihnachtstanne",
       "image": "/img/2f1xGCu.png",
       "description": "Fichtensetzling",
@@ -20993,6 +21619,12 @@
       "image": "/img/wXnOn9c.png",
       "description": "Vermehrung I\n\nFür ein Meisterwerk! Nicht nutzen!\n\nWeizen",
       "label": ""
+    },
+    {
+      "title": "Wichtel-Rang (Dauerhaft)",
+      "image": "/img/Wichtel-Rang_(Dauerhaft)_Cloud.png",
+      "description": "Unendlichkeit\nAktiviert dir den Prefix-Rang im /prefix Menü.\nRang: Wichtel-Rang (Dauerhaft)\n \nBenutze das Item, um den Prefix-Rang zu aktivieren.\n\nAuf dem Kopf:\n+2 Rüstung\n\nKupferhelm",
+      "label": "Weihnachtskiste 2026"
     },
     {
       "title": "Windspiel",
