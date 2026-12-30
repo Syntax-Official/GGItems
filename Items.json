@@ -6971,14 +6971,14 @@
     },
     {
       "title": "Kopf | Orange-Pinker Wächter",
-      "image": "/img/epc_26_07_guardian.png",
+      "image": "/img/epc_26_07_guradian.png",
       "description": "Kopf",
       "credits": "",
       "label": "Epische  Kiste 2026"
     },
     {
       "title": "Kopf | Orange-Roter Wächter",
-      "image": "/img/epc_26_06_guardian.png",
+      "image": "/img/epc__26_06_guardian.png",
       "description": "Kopf",
       "credits": "",
       "label": "Epische Kiste 2026"
@@ -10473,7 +10473,7 @@
     },
     {
       "title": "Suffix | Stern-Suffix",
-      "image": "/img/suffix_stern.png",
+      "image": "/img/suffix_star.png",
       "description": "Schärfe I\n\nAktiviert den Stern-Suffix in /suffix per Rechtsklick!\nSigniert von AbgegrieftHD am 01.06.2025\n\nNetherstern",
       "credits": "",
       "label": "Sommer-Kiste 2026"
@@ -17836,14 +17836,14 @@
     },
     {
       "title": "Kopf | Orange-Pinker Wächter",
-      "image": "/img/epc_26_07_guardian.png",
+      "image": "/img/epc_26_07_guradian.png",
       "description": "Kopf",
       "credits": "",
       "label": "Köpfe Kiste 2026"
     },
     {
       "title": "Kopf | Orange-Roter Wächter",
-      "image": "/img/epc_26_06_guardian.png",
+      "image": "/img/epc__26_06_guardian.png",
       "description": "Kopf",
       "credits": "",
       "label": "Köpfe Kiste 2026"
@@ -18027,7 +18027,7 @@
     },
     {
       "title": "Laubhaufen",
-      "image": "/img/Laubhaufen_Cloud.png",
+      "image": "/img/Laubhaufen_Cloud501.png",
       "description": "Glück I\n\nLaubhaufen",
       "label": "Goldene Herbstkiste 2026"
     },
@@ -19801,7 +19801,7 @@
     },
     {
       "title": "Rechte | Plot-NPC-Skin: Boss-Blaze",
-      "image": "/img/plotnpc_bossblaze.png",
+      "image": "/img/plotnpc_skin_bossblaze.png",
       "description": "Schaltet das Aussehen des Boss-Blaze-NPCs frei.\n\nBenutzen, um das Aussehen freizuschalten.\n\nFlammen Töpferscherbe",
       "credits": "",
       "label": "Sommer-Kiste 2026"
@@ -20814,7 +20814,7 @@
     },
     {
       "title": "Taschenuhr des Stillstands",
-      "image": "/img/chr_tu_gh26.png",
+      "image": "/img/chro_tu_gh26.png",
       "description": "Zeitverzehrt\nLässt deinen Chunk für 5 Sekunden einfrieren.\nStillstand könnte Risse in der Zeit verursachen!\n\nUhr",
       "credits": "",
       "label": "Herbst-Kiste 2026"
