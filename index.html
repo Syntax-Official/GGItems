@@ -3,12 +3,1062 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-CCsk2NcqZmwpjr8pV2/gjqQ2LzaLDgR7en1gJtSi6E8='; style-src 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: https://forum.griefergames.de https://profile.griefergames.live; connect-src 'self'; base-uri 'none'; form-action 'none'">
   <title>GrieferGames Item-Liste</title>
 
   <link rel="icon" type="image/png" href="https://forum.griefergames.de/images/style-31/favicon-48x48.png" />
 
 <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@600;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=6" />
+  <style>
+:root{
+  --bg: #141414;
+  --bg-2: #1d1d1d;
+
+  --text: #ffffff;
+  --muted: rgba(255,255,255,0.70);
+
+  --accent: #bb5701;
+  --accent-2: #d06a12;
+  --accent-hover: #ff8a2a;
+
+  --radius: 18px;
+  --shadow: 0 10px 30px rgba(0,0,0,0.35);
+
+  --hero-image: url("/img/background.png");
+}
+
+*{ box-sizing:border-box; }
+html,body{ height:100%; }
+body{
+  margin:0;
+  font-family: Inter, Assistant, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+button, input, select, textarea{
+  font: inherit;
+  color: inherit;
+}
+
+.gg-container{
+  width: min(1320px, calc(100% - 56px));
+  margin: 0 auto;
+}
+
+.gg-hero{
+  position: relative;
+  height: 422px;
+  background-image:
+
+    radial-gradient(900px 520px at 0% 0%, rgba(187,87,1,0.26) 0%, rgba(187,87,1,0.00) 75%),
+    radial-gradient(900px 520px at 100% 0%, rgba(187,87,1,0.20) 0%, rgba(187,87,1,0.00) 75%),
+    radial-gradient(900px 520px at 50% 0%,  rgba(187,87,1,0.25) 0%, rgba(187,87,1,0.00) 100%),
+
+    linear-gradient(90deg, rgba(0,0,0,0.0) 0%, rgba(0,0,0,0.0) 45%, rgba(0,0,0,0.0) 100%),
+    linear-gradient(to bottom, rgba(0,0,0,0.0) 0%, rgba(0,0,0,0.0) 55%, rgba(20,20,20,0.93) 100%),
+    var(--hero-image);
+  background-size: cover;
+  background-position: center;
+  padding-bottom: 34px;
+}
+
+.gg-headerbar{
+  padding-top: 22px;
+}
+
+.gg-headerbar-inner{
+  display:flex;
+  align-items:center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.gg-header-left{
+  display:flex;
+  align-items:center;
+  margin-left: 68px;
+  gap: 16px;
+}
+
+.gg-header-right{
+  padding-top: 8px;
+  margin-right: 68px;
+}
+
+.gg-logo-link{ display:inline-flex; align-items:center; text-decoration:none; }
+
+.gg-logo{
+  height: 70px;
+  width: auto;
+  display:block;
+  margin-top: 8px;
+  filter: drop-shadow(0 10px 24px rgba(0,0,0,0.55));
+}
+
+.gg-header-appname{
+  font-weight: 900;
+  font-size: 25px;
+  margin-left: -15px;
+  margin-top: 10px;
+  text-transform: uppercase;
+  text-shadow: 0 10px 24px rgba(0,0,0,0.55);
+}
+
+.gg-pill-join{
+  display:flex;
+  align-items:center;
+  gap: 12px;
+  padding: 14px 18px;
+  background: transparent;
+  border: 0;
+  color: rgba(255,255,255,0.95);
+  cursor: pointer;
+  text-align: left;
+}
+
+.gg-pill-join i{
+  font-size: 16px;
+  opacity: 0.95;
+}
+
+.gg-pill-jointext{
+  display:flex;
+  flex-direction:column;
+  gap: 0px;
+}
+
+.gg-pill-address{
+  font-size: 16px;
+  letter-spacing: -0.01em;
+}
+
+.gg-pill-status{
+  display:flex;
+  align-items:center;
+  gap: 8px;
+  font-size: 13px;
+  color: rgba(187,87,1,0.95);
+}
+
+.gg-dot{
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: var(--accent);
+  display:inline-block;
+}
+
+.gg-pill-sep{
+  width: 1px;
+  height: 44px;
+  background: rgba(255,255,255,0.16);
+}
+
+.gg-pill-icon{
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color: rgba(255,255,255,0.92);
+  text-decoration:none;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  padding: 0;
+}
+
+.gg-pill-icon i{ font-size: 18px; }
+
+.gg-pill-icon:hover{
+  background: rgba(255,255,255,0.08);
+}
+
+.gg-gridicon{
+  width: 22px;
+  height: 22px;
+  display:block;
+}
+
+.gg-dropdown,
+.gg-apps-menu{
+  position:absolute;
+  top: calc(100% + 14px);
+  right: 0;
+  background: #111111;
+  border-radius: 11.5px;
+  display:none;
+  z-index: 9999;
+}
+
+.gg-dropdown.open,
+.gg-apps-menu.open{ display:block; }
+
+.gg-settings-menu{
+  width: 260px;
+  padding: 12px;
+}
+
+.gg-settings-menu button{
+  width:100%;
+  text-align:left;
+  padding: 12px 14px;
+  border-radius: 16px;
+  border: 1px solid rgba(255,255,255,0.08);
+  background: rgba(255,255,255,0.04);
+  color: rgba(255,255,255,0.92);
+  cursor:pointer;
+  font-weight: 900;
+}
+.gg-settings-menu button:hover{
+  background: rgba(255,255,255,0.08);
+}
+
+.gg-apps-menu{
+  width: min(550px, 92vw);
+  padding: 12px;
+}
+
+.gg-apps-menu-head{ margin-bottom: 16px; }
+
+.gg-apps-title{
+  font-size: 16px;
+}
+.gg-apps-subtitle{
+  font-size: 14px;
+  margin-top: 4px;
+  color: rgba(255,255,255,0.70);
+}
+
+.gg-apps-grid{
+  display:grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.gg-app-card{
+  display:flex;
+  gap: 10px;
+  align-items:center;
+  padding: 10px 12px;
+  border-radius: 18px;
+  text-decoration:none;
+  color: rgba(255,255,255,0.92);
+  border: 1px solid rgba(255,255,255,0.10);
+}
+.gg-app-card:hover{   background: rgba(187,87,1,0.14); }
+
+.gg-app-ico{
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background: rgba(0,0,0,0.28);
+  border: 1px solid rgba(255,255,255,0.10);
+  color: rgba(187,87,1,0.95);
+  font-size: 16px;
+}
+
+.gg-app-name{ font-size: 14px; }
+.gg-app-desc{ font-size: 12px; }
+
+.gg-subnav{
+  margin-top: 25px;
+  padding-bottom: 6px;
+  padding-left: 70px;
+}
+
+.gg-subnav-nav{
+  display:flex;
+  gap: 40px;
+  align-items:center;
+}
+
+.gg-subnav-link{
+  display:inline-flex;
+  align-items:center;
+  gap: 3px;
+  padding: 12px 4px;
+  color: rgba(255,255,255,0.92);
+  text-decoration:none;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  border-left: 0;
+  border-right: 0;
+  border-top: 0;
+  border-bottom: 0 !important;
+  cursor: pointer;
+  text-shadow: 0 10px 24px rgba(0,0,0,0.55);
+  transition: color .18s ease, opacity .18s ease;
+}
+
+.gg-subnav-link i{ opacity: 0.95; }
+
+.gg-subnav-link:hover{
+  color: var(--accent-hover) !important;
+}
+
+.gg-subnav-link:hover i{
+  color: var(--accent-hover) !important;
+}
+
+.gg-subnav-link.active{
+  border-bottom-color: rgba(255,255,255,0.60);
+}
+
+.gg-subnav-btn{ font: inherit; }
+
+.gg-hero-inner{
+  display:flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding-top: 9px;
+  padding-left: 67px;
+}
+
+.gg-hero-text{ min-width: 0; }
+
+.gg-hero-title{
+  font-size: 44px;
+  letter-spacing: -0.03em;
+  margin: 0;
+  text-shadow: 0 10px 30px rgba(0,0,0,0.60);
+}
+
+.gg-hero-subtitle{
+  margin: 10px 0 0;
+  color: rgba(255,255,255,0.82);
+  font-size: 18px;
+  text-shadow: 0 10px 30px rgba(0,0,0,0.55);
+}
+
+.gg-hero-illu{
+  width: 230px;
+  height: auto;
+  opacity: 0.98;
+  transform: translateY(-45px) translateX(-60px);
+  filter: drop-shadow(0 18px 28px rgba(0,0,0,0.55));
+}
+
+@media (max-width: 980px){
+  .gg-container{ width: calc(100% - 36px); }
+  .gg-headerbar-inner{ flex-wrap: wrap; gap: 12px; }
+  .gg-header-right{ width: 100%; }
+  .gg-pill{ width: 100%; justify-content: space-between; }
+  .gg-apps-grid{ grid-template-columns: 1fr; }
+  .gg-hero-title{ font-size: 44px; }
+  .gg-hero-illu{ display:none; }
+}
+
+@media (max-width: 520px){
+  .gg-container{ width: calc(100% - 28px); }
+  .gg-logo{ height: 46px; }
+  .gg-header-appname{ font-size: 14px; }
+  .gg-pill-join{ padding: 12px 14px; }
+
+.gg-pill-sep{ height: 40px; }
+}
+
+.gg-main{
+  background: var(--bg-2);
+  padding: 30px 0 60px;
+}
+
+.gg-pageintro{
+  margin-top: 10px;
+  margin-bottom: 18px;
+}
+
+.gg-page-title{
+  margin: 10px 0 0;
+  font-size: 24px;
+  letter-spacing: -0.02em;
+}
+
+.gg-card-title{
+  margin: 0 0 8px;
+  font-size: 18px;
+  font-weight: 900;
+}
+
+.gg-section{ margin-top: 18px; }
+
+.gg-card{
+  background: #111111;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.gg-card-welcome{
+  display:flex;
+  align-items:center;
+  justify-content: space-between;
+  gap: 18px;
+  font-size: 14px;
+  padding: 22px;
+}
+
+.gg-welcome-left{ min-width: 0; }
+
+.gg-eyebrow{
+  margin-top: 32px;
+  font-size: 12px;
+  font-weight: 600;
+  color: rgba(138, 146, 170, 1);
+}
+
+.gg-h2{
+  margin: 10px 0 8px;
+  font-size: 22px;
+}
+.gg-muted{   color: rgba(138, 146, 170, 1); margin:0; }
+
+.gg-search-filter{
+  display:flex;
+  align-items:center;
+  gap: 10px;
+}
+
+.gg-input-with-clear{
+  position:relative;
+  width: min(520px, 60vw);
+}
+
+.gg-input-with-clear input{
+  width:100%;
+  padding: 14px 44px 14px 14px;
+  border-radius: 16px;
+  border: 1px solid rgba(255,255,255,0.10);
+  background: rgba(0,0,0,0.35);
+  color: var(--text);
+  outline:none;
+  font-size: 14px;
+}
+
+.gg-input-with-clear input:focus{
+  border-color: rgba(187,87,1,0.55);
+  box-shadow: 0 0 0 4px rgba(187,87,1,0.18);
+}
+
+.gg-clear{
+  display:none;
+  position:absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 32px;
+  height: 32px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.08);
+  background: rgba(255,255,255,0.04);
+  color: rgba(255,255,255,0.80);
+  font-size: 22px;
+  cursor:pointer;
+}
+.gg-clear:hover{ background: rgba(255,255,255,0.08); }
+
+#categoryFilterDropdown{
+  height: 46px;
+  font-size: 14px;
+  padding: 12px 40px 12px 14px;
+  border-radius: 16px;
+  border: 1px solid rgba(255,255,255,0.10);
+  background: rgba(0,0,0,0.35);
+  color: var(--text);
+  outline: none;
+  cursor: pointer;
+  appearance: none;
+  background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white"><path d="M7 10l5 5 5-5z"/></svg>');
+  background-repeat:no-repeat;
+  background-position: right 12px center;
+  background-size: 20px;
+}
+
+.gg-card-surface{ padding: 18px; }
+
+.categories{
+  display:flex;
+  flex-direction:column;
+  gap: 12px;
+}
+
+.category{
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  padding: 14px 16px;
+  border-radius: 16px;
+  cursor:pointer;
+  display:flex;
+  justify-content: space-between;
+  align-items:center;
+  transition: background .2s ease;
+}
+.category:hover{ background: rgba(255,255,255,0.06); }
+
+.category-title{ font-weight: 900; letter-spacing: 0.01em; }
+.category-count{ color: rgba(255,255,255,0.70); font-weight: 800; font-size: 12px; }
+.category-arrow{ color: rgba(255,255,255,0.70); font-weight: 800; }
+
+.entries{
+  display:flex;
+  flex-wrap:wrap;
+  gap: 16px;
+  padding: 6px 0 18px;
+  justify-content:center;
+}
+
+.entry{
+  width: 240px;
+
+  border-radius: 18px;
+  border: 1px solid rgba(255,255,255,0.10);
+  background: rgba(255,255,255,0.04);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  position:relative;
+  cursor:pointer;
+  transition: transform .2s ease, background .2s ease;
+}
+.entry:hover{
+  transform: translateY(-2px) scale(1.02);
+  background: rgba(255,255,255,0.06);
+}
+.entry img{
+  max-width: 100%;
+  max-height: 120px;
+  object-fit: contain;
+  border-radius: 10px;
+}
+.entry-title{
+  margin-top: 12px;
+  width: 100%;
+  text-align:center;
+  padding: 10px 12px;
+  border-radius: 16px;
+  background: rgba(0,0,0,0.25);
+  border: 1px solid rgba(255,255,255,0.06);
+  font-weight: 900;
+  font-size: 15px;
+}
+.entry .label{
+  position:absolute;
+  top: 10px;
+  right: 10px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: rgba(187,87,1,0.22);
+  border: 1px solid rgba(187,87,1,0.35);
+  color: rgba(255,255,255,0.92);
+  font-weight: 900;
+  font-size: 12px;
+}
+
+#noResultsMessage{
+
+  margin-top: 18px;
+}
+
+.gg-no-results-inner{
+  padding: 16px;
+  border-radius: 16px;
+  background: rgba(0,0,0,0.25);
+  border: 1px solid rgba(255,255,255,0.08);
+  max-width: 760px;
+  margin: 0 auto;
+}
+.gg-no-results-title{ display:block; margin-bottom: 8px; }
+.gg-no-results a{ color: var(--accent); text-decoration: underline; }
+
+.overlay{
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.75);
+  display:none;
+  align-items:center;
+  justify-content:center;
+  z-index: 2000;
+  padding: 18px;
+}
+
+.overlay-content{
+  width: min(560px, 95vw);
+  max-height: 85vh;
+  overflow:auto;
+  background: rgba(10,10,10,0.90);
+  border: 1px solid rgba(255,255,255,0.10);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  padding: 18px;
+  text-align:center;
+}
+
+.overlay-content img{
+  max-width:100%;
+  max-height: 65vh;
+  border-radius: 14px;
+}
+
+.overlay-title{
+  margin: 16px 0 10px;
+  padding: 12px 14px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.10);
+  font-weight: 900;
+  font-size: 22px;
+}
+
+.btn{
+  width: 100%;
+  padding: 12px 12px;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,0.10);
+  background: rgba(255,255,255,0.06);
+  color: var(--text);
+  font-weight: 900;
+  cursor:pointer;
+}
+.btn:hover{ background: rgba(255,255,255,0.10); }
+
+.btn-dark{ background: rgba(255,255,255,0.04); }
+
+.overlay-close-btn{
+  width: 100%;
+  margin-top: 10px;
+  padding: 12px 12px;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,0.10);
+  background: rgba(255,255,255,0.06);
+  color: var(--text);
+  font-weight: 900;
+  cursor:pointer;
+}
+
+.toast{
+  display:none;
+  position: fixed;
+  bottom: 18px;
+  right: 18px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,0.10);
+  background: rgba(0,0,0,0.75);
+  color: var(--text);
+  box-shadow: var(--shadow);
+  font-weight: 900;
+  z-index: 3000;
+}
+.toast-green{ border-color: rgba(76,175,80,0.35); }
+.toast-red{ border-color: rgba(252,53,53,0.35); }
+
+.gg-footer{
+  background: #131313;
+  border-top: 1px solid rgba(255,255,255,0.06);
+}
+
+.gg-footer a,
+.gg-footer a:visited{
+  text-decoration: none;
+}
+
+.gg-appsbar{
+  padding: 50px;
+}
+
+.gg-appsbar-top{
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.gg-server-pill{
+  justify-self: start;
+  background: transparent;
+  border: none;
+  padding: 0;
+ transform: translateX(71.5px) translateY(0px);
+  border-radius: 0;
+  font-size: 16px;
+  color: rgba(255,255,255,0.85);
+}
+
+.gg-appsbar-brand{
+  justify-self: center;
+  transform: translateX(8px) translateY(0px);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-weight: 900;
+}
+
+.gg-footer-logo{
+  height: 70px;
+  width:auto;
+  opacity: 1;
+}
+
+.gg-footer-app{
+  font-size: 18x;
+  font-weight: 900;
+  margin-left: -12px;
+}
+
+.gg-appsbar-icons{
+  justify-self: end;
+  display: flex;
+  gap: 12px;
+  padding: 0 18px;
+  border-left: 1px solid rgba(255,255,255,0.12);
+  border-right: 1px solid rgba(255,255,255,0.12);
+
+}
+
+.gg-iconlink{
+  width: 40px;
+  height: 40px;
+  border-radius: 14px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color: rgba(255,255,255,0.90);
+  text-decoration:none;
+}
+.gg-iconlink:hover{
+  background: rgba(255,255,255,0.08);
+}
+
+.gg-appsbar-links{
+  margin-top: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 22px 62px;
+}
+
+.gg-appsbar-links a{
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 15px;
+  color: rgba(255,255,255,0.82);
+  white-space: nowrap;
+}
+
+.gg-appsbar-links a i{
+  font-size: 16px;
+  opacity: 0.95;
+}
+
+.gg-appsbar-links a:hover{
+  color: #ff8a2a;
+  text-underline-offset: 4px;
+}
+
+.gg-footer-bottom{
+  border-top: none;
+  padding: 62px 0 40px;
+  font-size: 16px;
+  color: rgba(255,255,255,0.65);
+}
+
+.gg-footer-bottom-inner{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  text-align: center;
+}
+
+.gg-footer-legal{
+  display: flex;
+  gap: 12px;
+}
+
+.gg-footer-legal a{
+  color: rgba(255,255,255,0.80);
+}
+.gg-footer-legal a:hover{
+color: #ff8a2a;
+  text-underline-offset: 4px;
+}
+
+@media (max-width: 900px){
+  .gg-hero-inner{ padding-top: 56px; }
+  .gg-hero-title{ font-size: 36px; }
+  .gg-hero-illu{ display:none; }
+
+  .gg-card-welcome{ flex-direction:column; align-items: stretch; }
+  .gg-search-filter{ flex-direction:column; align-items: stretch; }
+  .gg-input-with-clear{ width: 100%; }
+
+  .gg-appsbar-links{ flex-wrap: wrap; gap: 14px 26px; }
+}
+
+.gg-pill{
+
+  width: 460px;
+  height: 50px;
+
+  display:flex;
+  align-items:center;
+
+  border-radius: 11.5px;
+
+  background: rgba(0,0,0,0.45);
+
+}
+
+.gg-pill-join{
+
+  padding: 15px;
+}
+
+.gg-pill-address{
+  font-size: 15px;
+  padding-top: 7px;
+}
+
+.gg-pill-status{
+  font-size: 12px;
+}
+
+.gg-pill-sep{
+  height: 35px;
+  background: rgba(255,255,255,0.14);
+}
+
+.gg-pill-icon{
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  transition: background .18s ease, transform .18s ease;
+}
+
+.gg-pill-icon:hover{
+  background: rgba(255,255,255,0.07);
+  transform: translateY(-1px);
+}
+
+.gg-headerbar {
+  position: relative;
+  z-index: 50;
+}
+
+.gg-dropdown,
+.gg-apps-menu{
+  z-index: 9999;
+}
+
+.gg-footer{
+  color: #ffffff;
+}
+.gg-footer a,
+.gg-footer a:visited{
+  text-decoration: none;
+}
+
+.gg-footer-copy-main{
+  color: #cacad5;
+}
+.gg-footer-copy-disclaimer{
+  color: #8f91ac;
+}
+
+.gg-search-filter input,
+.gg-search-filter select{
+  font-family: Inter, Assistant, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  font-weight: 600;
+}
+
+.gg-has-tip{
+  position: relative;
+  overflow: visible;
+}
+
+.gg-has-tip::after{
+  content: attr(data-tip);
+  position: absolute;
+  left: 50%;
+  top: calc(100% + 8px);
+  transform: translateX(-50%) translateY(-6px);
+  opacity: 0;
+
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 800;
+  font-size: 12px;
+  line-height: 1;
+
+  white-space: nowrap;
+  pointer-events: none;
+  z-index: 99999;
+
+  transition: opacity .18s ease, transform .18s ease;
+  box-shadow: 0 14px 34px rgba(0,0,0,.45);
+}
+
+.gg-has-tip:hover::after,
+.gg-has-tip:focus-visible::after{
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+.edit-btn {
+  border-radius: 10px;
+  padding: 10px 12px;
+  border: 1px solid rgba(255,255,255,0.06);
+  margin-top: 6px;
+}
+
+@media (max-width: 980px){
+  .gg-header-left{ margin-left: 0; }
+  .gg-header-right{ margin-right: 0; }
+
+  .gg-subnav{ padding-left: 0; }
+  .gg-hero-inner{ padding-left: 0; }
+
+  .gg-subnav-nav{
+    gap: 18px;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  .gg-subnav-link{ white-space: nowrap; }
+}
+
+@media (max-width: 520px){
+  .gg-pill{ width: 100%; }
+}
+
+@media (max-width: 900px){
+  html, body { overflow-x: hidden; }
+
+  .gg-appsbar{ padding: 28px 16px; }
+
+  .gg-appsbar-top{
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 16px;
+  }
+
+  .gg-server-pill,
+  .gg-appsbar-brand{
+    transform: none;
+    justify-self: center;
+  }
+
+  .gg-appsbar-icons{
+    justify-self: center;
+    border-left: 0;
+    border-right: 0;
+    padding: 0;
+  }
+
+  .gg-server-pill{
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    text-align: center;
+  }
+
+  .gg-appsbar-links{
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px 22px;
+  }
+}
+
+.gg-pill { width: 460px; }
+
+@media (max-width: 980px){
+  .gg-pill { width: 100%; max-width: 460px; }
+
+}
+
+@media (max-width: 900px){
+  .gg-appsbar-top{ display: none; }
+  .gg-appsbar{ padding: 24px 16px; }
+  .gg-footer-bottom{ padding: 28px 0 30px; }
+}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid var(--accent-hover)!important;outline-offset:3px}
+.category{gap:10px;width:100%;text-align:left}
+.category-count{margin-left:auto;white-space:nowrap}
+.entry{height:auto;min-height:240px;padding:48px 14px 14px;overflow-wrap:anywhere}
+.entry .label{max-width:calc(100% - 20px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.entry-title{margin-top:auto}
+.entry img,.entry .missing{margin:auto;min-height:0}
+.missing,#loadStatus{color:var(--muted);text-align:center}
+#loadStatus .btn,#more{display:block;width:fit-content;margin:16px auto}
+.overlay{width:100%;height:100%;max-width:none;max-height:none;color:inherit;border:0}
+.overlay[open]{display:flex}
+.overlay::backdrop{background:transparent}
+body:has(dialog[open]){overflow:hidden}
+.overlay-content{overflow-wrap:anywhere}
+#overlay-description{white-space:pre-wrap}
+.credit{color:#8aaaff}
+.artist{color:#ffb347}
+.gg-welcome-right,.gg-input-with-clear{min-width:0}
+.gg-app-card{width:100%;min-width:0}
+.gg-apps-menu{max-height:70vh;overflow-y:auto}
+.gg-pill-join{min-width:0;flex:1 1 auto}
+
+.gg-pill-jointext{min-width:0}
+.gg-pill-address{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gg-logo-link{min-width:0}
+.gg-logo{max-width:100%;object-fit:contain}
+.gg-header-appname{white-space:nowrap}
+.gg-apps-menu{max-width:min(550px,calc(100vw - 48px))}
+@media(max-width:980px){
+  .gg-header-left{max-width:100%}
+  .gg-header-right{min-width:0}
+  .gg-apps-menu{max-width:min(440px,calc(100vw - 48px))}
+}
+@media(max-width:600px){
+
+.gg-pill-icon{width:36px;height:40px}
+  .gg-pill-join{padding:0 6px;gap:4px}
+  .gg-pill-join i,.gg-has-tip::after{display:none}
+  .gg-settings-menu{right:0;max-width:calc(100vw - 44px)}
+  .gg-apps-menu{width:calc(100vw - 52px)}
+  .gg-input-with-clear input,#categoryFilterDropdown{font-size:16px;width:100%}
+  .gg-card-surface{padding:10px}
+  .category{padding:12px 10px;font-size:14px}
+  .entries{gap:10px}
+  .entry{width:calc(50% - 5px);min-height:180px;padding:42px 6px 6px}
+  .entry img{max-height:80px}
+  .entry .label{font-size:11px;padding:4px 6px}
+  .entry-title{padding:8px 4px;font-size:13px}
+  .overlay-title{font-size:18px;border-radius:16px}
+  .gg-footer-bottom-inner{flex-wrap:wrap;gap:16px}
+}
+@media(max-width:340px){.entry{width:100%}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.entries{container-type:inline-size}
+@media(min-width:601px){
+  @container (width < 496px){.entry:nth-child(odd){background-color:rgba(255,255,255,.06)}}
+  @container (496px <= width < 752px){.entry:is(:nth-child(4n+1),:nth-child(4n+2)){background-color:rgba(255,255,255,.06)}}
+  @container (752px <= width < 1008px){.entry:is(:nth-child(6n+1),:nth-child(6n+2),:nth-child(6n+3)){background-color:rgba(255,255,255,.06)}}
+  @container (1008px <= width < 1264px){.entry:is(:nth-child(8n+1),:nth-child(8n+2),:nth-child(8n+3),:nth-child(8n+4)){background-color:rgba(255,255,255,.06)}}
+  @container (width >= 1264px){.entry:is(:nth-child(10n+1),:nth-child(10n+2),:nth-child(10n+3),:nth-child(10n+4),:nth-child(10n+5)){background-color:rgba(255,255,255,.06)}}
+}
+  </style>
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet" />
 </head>
 
@@ -54,10 +1104,9 @@
               </button>
 
               <div class="gg-dropdown gg-settings-menu" id="settingsMenu" aria-hidden="true">
-                <button type="button" onclick="exportData()">Items exportieren</button>
+                <button type="button" id="exportBtn" disabled>Items exportieren</button>
               </div>
 
-              <input type="file" id="import-file" style="display:none" onchange="importData(event)" />
             </div>
 
             <div class="gg-pill-sep" aria-hidden="true"></div>
@@ -138,18 +1187,17 @@
         </div>
       </div>
 
-      <!-- SUBMENU -->
       <div class="gg-container gg-subnav">
         <nav class="gg-subnav-nav" aria-label="Untermenü">
           <a class="gg-subnav-link active" href="https://items.griefergames.net/">
             <i class="fa-solid fa-table-list"></i>
             Items
           </a>
-          <a class="gg-subnav-link" href="#search" onclick="document.getElementById('search')?.focus()">
+          <a class="gg-subnav-link" href="#search">
             <i class="fa-solid fa-magnifying-glass"></i>
             Item-Suche
           </a>
-          <button class="gg-subnav-link gg-subnav-btn" type="button" onclick="openInfoPopup()">
+          <button class="gg-subnav-link gg-subnav-btn" type="button" id="infoBtn">
             <i class="fa-solid fa-circle-info"></i>
             Informationen
           </button>
@@ -157,7 +1205,6 @@
       </div>
     </div>
 
-    <!-- HERO CONTENT (nur EINMAL) -->
     <div class="gg-container gg-hero-inner">
       <div class="gg-hero-text">
         <h1 class="gg-hero-title">Item-Liste</h1>
@@ -168,15 +1215,13 @@
     </div>
   </header>
 
-  <!-- MAIN -->
   <main class="gg-main">
-<!-- Page Intro (wie Original: ÜBER der Box) -->
+
 <section class="gg-container gg-pageintro">
   <div class="gg-eyebrow">WILLKOMMEN IN DER</div>
   <h2 class="gg-page-title">GrieferGames Item-Liste</h2>
 </section>
 
-<!-- Box (innen: "Items" + Text, rechts Suche + Kategorien) -->
 <section class="gg-container gg-section">
   <div class="gg-card gg-card-welcome">
     <div class="gg-welcome-left">
@@ -189,11 +1234,11 @@
     <div class="gg-welcome-right">
       <div class="gg-search-filter">
         <div class="gg-input-with-clear">
-          <input type="text" id="search" placeholder="Suchen.." autocomplete="off" />
+          <input type="text" id="search" disabled aria-label="Items durchsuchen" placeholder="Suchen …" autocomplete="off" />
           <button class="gg-clear" id="searchClear" type="button" aria-label="Suche leeren">×</button>
         </div>
 
-        <select id="categoryFilterDropdown" onchange="applyCategoryFilter()">
+        <select id="categoryFilterDropdown" disabled aria-label="Kategorie">
           <option value="" disabled selected>Kategorien</option>
         </select>
       </div>
@@ -201,15 +1246,13 @@
   </div>
 </section>
 
-
-
-
-    <!-- Kategorien + Items -->
     <section class="gg-container gg-section">
       <div class="gg-card gg-card-surface">
+        <div id="loadStatus" role="status">Items werden geladen …</div>
         <div class="categories" id="categories"></div>
+        <button id="more" class="btn" hidden>Mehr Items anzeigen</button>
 
-        <div id="noResultsMessage" class="gg-no-results" style="display:none;">
+        <div id="noResultsMessage" class="gg-no-results" role="status" hidden>
           <div class="gg-no-results-inner">
             <strong class="gg-no-results-title">💡 Item nicht gefunden?</strong>
             <div class="gg-no-results-text">
@@ -225,55 +1268,19 @@
     </section>
   </main>
 
-  <!-- Overlays -->
-  <div class="overlay" id="overlay" onclick="closeOverlayOnOutsideClick(event)">
+  <dialog class="overlay" id="overlay" aria-labelledby="overlay-title">
     <div class="overlay-content">
       <a id="overlay-image-link" href="#" target="_blank" rel="noopener">
-        <img id="overlay-image" src="" alt="Preview" />
+        <img id="overlay-image" alt="" />
       </a>
+      <span id="missing" class="missing" hidden>Bild fehlt</span>
       <h1 id="overlay-title" class="overlay-title"></h1>
       <p id="overlay-description"></p>
-      <button class="overlay-close-btn" onclick="closeOverlay()">Schließen</button>
+      <button class="overlay-close-btn">Schließen</button>
     </div>
-  </div>
+  </dialog>
 
-  <div class="overlay" id="add-overlay" onclick="closeAddOverlayOnOutsideClick(event)">
-    <div class="overlay-content">
-      <h2>Neues Item hinzufügen</h2>
-      <input type="text" id="add-title" placeholder="Name" />
-      <input type="text" id="add-image" placeholder="Bild-URL" />
-      <textarea id="add-description" placeholder="Beschreibung"></textarea>
-      <input type="text" id="add-label" placeholder="Label" />
-      <select id="add-category">
-        <option value="1.8">1.8</option>
-        <option value="Cloud">Cloud</option>
-      </select>
-      <button onclick="saveNewEntry()" class="btn btn-green">Hinzufügen</button>
-      <button class="btn btn-red" onclick="closeAddOverlay()">Abbrechen</button>
-    </div>
-  </div>
-
-  <div class="overlay" id="edit-overlay" onclick="closeEditOverlayOnOutsideClick(event)">
-    <div class="overlay-content">
-      <h2>Item bearbeiten</h2>
-      <input type="text" id="edit-title" placeholder="Namen bearbeiten" />
-      <input type="text" id="edit-image" placeholder="Bild-URL bearbeiten" />
-      <textarea id="edit-description" placeholder="Beschreibung bearbeiten"></textarea>
-      <input type="text" id="edit-label" placeholder="Label bearbeiten" />
-      <select id="edit-category">
-        <option value="1.8">1.8</option>
-        <option value="Cloud">Cloud</option>
-      </select>
-      <button onclick="saveEdit()" class="btn btn-green">Speichern</button>
-      <button onclick="deleteEntryFromEditOverlay()" class="btn btn-red">Löschen</button>
-      <button onclick="closeEditOverlay()" class="btn btn-dark">Abbrechen</button>
-    </div>
-  </div>
-
-  <div id="success-message" class="toast toast-green">Item erfolgreich hinzugefügt!</div>
-  <div id="successdel-message" class="toast toast-red">Item erfolgreich gelöscht!</div>
-
-  <div id="info-popup" class="overlay" style="display:none;" onclick="closeInfoPopup(event)">
+  <dialog id="info-popup" class="overlay" aria-label="Informationen">
     <div class="overlay-content">
       <h2 style="color: var(--accent);">Informationen</h2>
       <p class="gg-muted" style="text-align:left; line-height:1.6;">
@@ -282,18 +1289,16 @@
         Falls Items fehlen sollten oder ihr Verbesserungsvorschläge habt, könnt ihr euch gerne auf unserem
         <a href="https://discord.griefergames.net" target="_blank" rel="noopener" style="color: var(--accent); text-decoration:none;">Discord</a> melden! :) <br /><br />
       </p>
-      <button class="btn btn-dark" onclick="closeInfoPopup()">Okay</button>
+      <button class="btn btn-dark">Okay</button>
     </div>
-  </div>
+  </dialog>
 
-  <!-- FOOTER -->
   <footer class="gg-footer">
     <div class="gg-appsbar">
       <div class="gg-container gg-appsbar-top">
 <a class="gg-server-pill gg-has-tip" data-tip="Jetzt GrieferGames beitreten!" href="https://profile.griefergames.net/join" rel="noopener">
   ▶ play.griefergames.net
 </a>
-
 
         <div class="gg-appsbar-brand">
           <img src="https://profile.griefergames.live/img/logo.png" class="gg-footer-logo" alt="GrieferGames" />
@@ -331,674 +1336,466 @@
         <span class="gg-footer-legal">
           <a href="https://store.griefergames.net/datenschutz/" target="_blank" rel="noopener">Datenschutz</a>
           <a href="https://store.griefergames.net/impressum/" target="_blank" rel="noopener">Impressum</a>
-        </span> 
+        </span>
       </div>
     </div>
   </footer>
 
-  <script>
-    let data = { "1.8": [], "Cloud": [] };
-    let categoryFilters = {};
-    let categoryState = {};
-    let editEntry = null;
-
-    const categoriesContainer = document.getElementById('categories');
-    const searchInput = document.getElementById('search');
-    const searchClear = document.getElementById('searchClear');
-
-    const overlay = document.getElementById('overlay');
-    const overlayImage = document.getElementById('overlay-image');
-    const overlayImageLink = document.getElementById('overlay-image-link');
-    const overlayTitle = document.getElementById('overlay-title');
-    const overlayDescription = document.getElementById('overlay-description');
-
-    const editOverlay = document.getElementById('edit-overlay');
-
-const PAGE_SIZE = 80;
-const SEARCH_MIN = 1;
-let renderLimit = PAGE_SIZE;
-let totalMatchesAll = 0;
-
-function resetPaging() {
-  renderLimit = PAGE_SIZE;
-}
-
-    function normalizeText(str) {
-      if (!str) return '';
-      return str
-              .toString()
-              .toLowerCase()
-              .replace(/ä/g, 'ae')
-              .replace(/ö/g, 'oe')
-              .replace(/ü/g, 'ue')
-              .replace(/ß/g, 'ss')
-              // alle gängigen Trenn-/Sonderzeichen zu Leerzeichen normalisieren
-              .replace(/[-_./\\,;:!?'"()\[\]{}]+/g, ' ')
-              .replace(/\s+/g, ' ')
-              .trim();
+  <script type="application/json" id="filters">
+{
+  "Alles": {
+    "filter": ""
+  },
+  "Frühling": {
+    "filter": "Frühlings-Kiste ",
+    "priorityRange": {
+      "start": "2025-03-01",
+      "end": "2025-05-31"
     }
+  },
+  "Sommer": {
+    "filter": "Sommer-Kiste ",
+    "priorityRange": {
+      "start": "20xx-06-01",
+      "end": "20xx-08-31"
+    },
+    "priority": 1
+  },
+  "Herbst": {
+    "filter": "Herbst-Kiste ",
+    "priorityRange": {
+      "start": "2025-09-01",
+      "end": "2025-11-15"
+    }
+  },
+  "Winter": {
+    "filter": "Winter-Kiste ",
+    "priorityRange": {
+      "start": "20xx-12-01",
+      "end": "20xx-02-28"
+    }
+  },
+  "Supreme-Kiste": {
+    "filter": "Supreme-Kiste"
+  },
+  "Epische Kiste": {
+    "filter": "Epische Kiste "
+  },
+  "Vote-Kiste": {
+    "filter": "Vote-Kiste"
+  },
+  "Ostern": {
+    "filter": "Oster-Event ",
+    "priorityRange": {
+      "start": "2025-03-15",
+      "end": "2025-04-15"
+    },
+    "priority": 1
+  },
+  "Halloween": {
+    "filter": "Halloween-Event ",
+    "priorityRange": {
+      "start": "2025-10-15",
+      "end": "2025-11-05"
+    },
+    "priority": 1
+  },
+  "Weihnachten": {
+    "filter": "Weihnachts-Event ",
+    "priorityRange": {
+      "start": "2025-12-01",
+      "end": "2025-12-31"
+    },
+    "priority": 0
+  },
+  "AdminEvil": {
+    "filter": "AdminEvil-Item"
+  },
+  "Adventurer": {
+    "filter": "Adventurer-Items | ",
+    "priorityRange": {
+      "start": "2025-06-01",
+      "end": "2025-08-31"
+    },
+    "priority": 4
+  },
+  "Angeln": {
+    "filter": "Angel-Event "
+  },
+  "Birth-Items": {
+    "filter": "BIRTH-Item ",
+    "priority": 1
+  },
+  "Bonze-Klingen": {
+    "filter": "Bonze-Klinge "
+  },
+  "Bug-Items": {
+    "filter": "Bug-Items | "
+  },
+  "CustomBlocks": {
+    "filter": "CustomBlocks"
+  },
+  "Events": {
+    "filter": "Event-Items | "
+  },
+  "Fragmente": {
+    "filter": "Fragmente | "
+  },
+  "GrieferPass": {
+    "filter": "GrieferPass | "
+  },
+  "Jubiläum": {
+    "filter": "GG-Jubiläum "
+  },
+  "Köpfe": {
+    "filter": "Köpfe | "
+  },
+  "LordVarus": {
+    "filter": "LordVarus-Item"
+  },
+  "Orb-System": {
+    "filter": "Orb-Items | "
+  },
+  "Partikel": {
+    "filter": "Partikel-Effekt | "
+  },
+  "Perks": {
+    "filter": "Perks | "
+  },
+  "Prefixe": {
+    "filter": "Prefixe | "
+  },
+  "Ränder": {
+    "filter": "Rand-Effekt | "
+  },
+  "Rechte": {
+    "filter": "Rechte | "
+  },
+  "Rypex": {
+    "filter": "Rypex-Item"
+  },
+  "Schriften": {
+    "filter": "Schriften | "
+  },
+  "Swap-Token": {
+    "filter": "Swap-Token "
+  },
+  "Talisman": {
+    "filter": "Talisman "
+  },
+  "Team-Items": {
+    "filter": "Team-Item "
+  },
+  "Zauberwald": {
+    "filter": "Zauberwald | "
+  },
+  "Zwieback": {
+    "filter": "Zwieback-Item"
+  }
+}
+  </script>
+  <script>
+(() => {
+  'use strict';
+  const byId = id => document.getElementById(id);
+  const search = byId('search');
+  const clear = byId('searchClear');
+  const filter = byId('categoryFilterDropdown');
+  const list = byId('categories');
+  const status = byId('loadStatus');
+  const more = byId('more');
+  const dialog = byId('overlay');
+  const info = byId('info-popup');
+  const menus = ['settings', 'apps'].map(id => [byId(id + 'Btn'), byId(id + 'Menu')]);
+  const categories = JSON.parse(byId('filters').textContent);
+  const networks = ['1.8', 'Cloud'];
+  const pageSize = 80;
+  let byTitle = new Map();
+  const collapsed = new Set();
+  let catalog;
+  let groups = [];
+  let pending = [];
 
-let scrollRaf = null;
-window.addEventListener('scroll', () => {
-  if (scrollRaf) return;
-  scrollRaf = requestAnimationFrame(() => {
-    scrollRaf = null;
+  let searchTimer;
 
-    const nearBottom =
-      window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 900;
+  function element(tag, className, text) {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined) node.textContent = text;
+    return node;
+  }
 
-    if (!nearBottom) return;
+  function showMenu(active) {
+    for (const [button, menu] of menus) {
+      const open = menu === active;
+      menu.classList.toggle('open', open);
+      menu.setAttribute('aria-hidden', String(!open));
+      button.setAttribute('aria-expanded', String(open));
+    }
+  }
 
-    if (renderLimit < totalMatchesAll) {
-      renderLimit += PAGE_SIZE;
-      renderCategories();
+  for (const [button, menu] of menus) {
+    button.addEventListener('click', () => showMenu(menu.classList.contains('open') ? null : menu));
+  }
+  document.addEventListener('click', event => {
+    if (!event.target.closest('.gg-dd')) showMenu(null);
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape') showMenu(null);
+  });
+  byId('joinBtn').addEventListener('click', async event => {
+    const label = event.currentTarget.querySelector('.gg-pill-status span:last-child');
+    try {
+      await navigator.clipboard.writeText('play.griefergames.net');
+      label.textContent = 'Kopiert!';
+    } catch {
+      label.textContent = 'Adresse oben';
+    }
+    setTimeout(() => { label.textContent = 'Joine jetzt!'; }, 2000);
+  });
+
+  function configureFilters() {
+    const now = new Date();
+    const day = [now.getFullYear(), String(now.getMonth()+1).padStart(2,'0'), String(now.getDate()).padStart(2,'0')].join('-');
+    function active({priorityRange: range}) {
+      if (!range) return false;
+      const {start, end} = range;
+      if (!start.startsWith('20xx')) return start <= day && day <= end;
+      const a = start.slice(5), b = end.slice(5), today = day.slice(5);
+      return a <= b ? a <= today && today <= b : today >= a || today <= b;
+    }
+    const priority = item => active(item) ? item.priority ?? 999 : Infinity;
+    const entries = Object.entries(categories).filter(([,item]) => !item.hidden);
+    entries.sort(([,a],[,b]) => priority(a) - priority(b));
+    for (const [name,item] of entries) {
+      filter.add(new Option((active(item) ? '★ ' : '') + name.replace(/^\*/, ''), name));
+    }
+  }
+
+  function normalize(value) {
+    return value.toLowerCase().replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue')
+      .replace(/ß/g,'ss').replace(/[-_./\\,;:!?'"()\[\]{}]+/g,' ').replace(/\s+/g,' ').trim();
+  }
+
+  function prepare(data) {
+    if (!data || Object.keys(data).length !== networks.length) throw Error();
+    const index = new Map();
+    const result = networks.map(name => {
+      if (!Array.isArray(data[name])) throw Error();
+      const items = data[name].map(item => {
+        if (!item || typeof item.title !== 'string' || !item.title.trim() ||
+            typeof item.image !== 'string' || !/^\/img\/[^/\\?#%\u0000-\u001f]+\.png$/i.test(item.image) ||
+            ['label','description','credits'].some(key => key in item && typeof item[key] !== 'string')) throw Error();
+        const raw = [item.title, (item.description || '').replace(/<credits(?:IM|T)?>/gi,''), item.label || ''].join('\n').toLowerCase();
+        if (!index.has(item.title)) index.set(item.title, item);
+        return {item, raw, text: normalize(raw)};
+      });
+      return {name, items};
+    });
+    if (!index.size) throw Error();
+    byTitle = index;
+    return result;
+  }
+
+  function card(item) {
+    const button = element('button','entry');
+    button.type = 'button';
+    const image = element('img');
+    image.alt = '';
+    image.loading = 'lazy';
+    image.decoding = 'async';
+    image.onerror = () => image.replaceWith(element('span','missing','Bild fehlt'));
+    image.src = item.image;
+    if (item.label) button.append(element('span','label',item.label));
+    button.append(image, element('span','entry-title',item.title));
+    button.addEventListener('click', () => {
+      const hash = '#' + encodeURIComponent(item.title.replace(/\s+/g,'_'));
+      const url = new URL(location.href);
+      url.hash = hash;
+      if (location.hash !== url.hash) history.pushState(null,'',url);
+      showItem(item);
+    });
+    return button;
+  }
+
+  const observer = new IntersectionObserver(entries => {
+    if (entries.some(entry => entry.isIntersecting)) appendPage();
+  }, {rootMargin:'500px'});
+
+  function appendPage() {
+    observer.disconnect();
+    let remaining = pageSize;
+    while (pending.length && remaining) {
+      const section = pending[0];
+      const end = Math.min(section.offset + remaining, section.items.length);
+      const fragment = document.createDocumentFragment();
+      while (section.offset < end) {
+        fragment.append(card(section.items[section.offset++].item));
+        remaining--;
+
+      }
+      section.grid.append(fragment);
+      if (section.offset === section.items.length) pending.shift();
+    }
+    more.hidden = !pending.length;
+    if (!more.hidden) observer.observe(more);
+  }
+
+  function render() {
+    const query = search.value.trim().toLowerCase();
+    const tokens = normalize(query).split(' ').filter(Boolean);
+    const matches = query.includes('|') ? entry => entry.raw.includes(query)
+      : entry => tokens.every(token => entry.text.includes(token));
+    const fragment = document.createDocumentFragment();
+    pending = [];
+
+    for (const {name, items} of groups) {
+      const results = query ? items.filter(matches) : items;
+      if (!results.length) continue;
+      const header = element('button','category');
+      header.type = 'button';
+      const arrow = element('span','category-arrow');
+      arrow.setAttribute('aria-hidden','true');
+      const grid = element('div','entries');
+      const section = {grid, items:results, offset:0};
+      function updateHeader() {
+        const open = !collapsed.has(name);
+        grid.hidden = !open;
+        header.setAttribute('aria-expanded',String(open));
+        arrow.textContent = open ? '▼' : '▶';
+      }
+      header.append(element('span','category-title',name + ' Netzwerk'),
+        element('span','category-count',results.length + ' Items'),arrow);
+      header.addEventListener('click', () => {
+        if (collapsed.delete(name)) {
+          updateHeader();
+          if (section.offset < results.length) {
+            pending.unshift(section);
+            appendPage();
+          }
+        } else {
+          collapsed.add(name);
+          updateHeader();
+          pending = pending.filter(group => group !== section);
+          if (!pending.length) more.hidden = true;
+        }
+      });
+      updateHeader();
+      fragment.append(header,grid);
+      if (!grid.hidden) pending.push(section);
+    }
+    list.replaceChildren(fragment);
+    byId('noResultsMessage').hidden = !!list.childElementCount;
+    appendPage();
+  }
+
+  function updateSearch() {
+    clear.style.display = search.value.trim() ? 'block' : 'none';
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(render, 75);
+  }
+  search.addEventListener('input', () => {
+    filter.selectedIndex = 0;
+    updateSearch();
+  });
+  filter.addEventListener('change', () => {
+    search.value = categories[filter.value].filter;
+    updateSearch();
+  });
+  clear.addEventListener('click', () => {
+    search.value = '';
+    filter.selectedIndex = 0;
+    search.focus();
+    updateSearch();
+  });
+  more.addEventListener('click', appendPage);
+
+  const credits = {
+    '<credits>':['Vielen Dank an ', ' für den Beitrag! 🤝'],
+    '<creditsIM>':['Das Bild stammt von ', ' – danke für deinen Support! ✨'],
+    '<creditsT>':['Das Item hätten wir ohne ', ' nicht auf dem Schirm gehabt, danke dir! 📝']
+  };
+  function showItem(item) {
+    info.close();
+    const link = byId('overlay-image-link');
+    const image = byId('overlay-image');
+    const missing = byId('missing');
+    link.hidden = false;
+    missing.hidden = true;
+    image.onerror = () => {
+      link.hidden = true;
+      missing.hidden = false;
+    };
+    link.href = item.image;
+    image.alt = item.title;
+    image.src = item.image;
+    byId('overlay-title').textContent = item.title;
+    const description = byId('overlay-description');
+    description.replaceChildren();
+    for (const part of (item.description || '').split(/(<credits(?:IM|T)?>)/)) {
+      if (!Object.hasOwn(credits,part)) description.append(part);
+      else if (item.credits) {
+        const [prefix,suffix] = credits[part];
+        description.append(prefix,element('span',part === '<creditsIM>' ? 'artist' : 'credit',item.credits),suffix);
+      }
+    }
+    if (!dialog.open) dialog.showModal();
+    dialog.querySelector('.overlay-content').scrollTop = 0;
+  }
+  function fromHash() {
+    let title;
+    try { title = decodeURIComponent(location.hash.slice(1)); } catch { title = ''; }
+    const item = byTitle.get(title.replace(/_/g,' ')) || byTitle.get(title);
+    if (item) showItem(item);
+    else dialog.close();
+  }
+  window.addEventListener('hashchange',fromHash);
+  byId('infoBtn').addEventListener('click', () => info.showModal());
+  for (const popup of [dialog,info]) {
+    popup.addEventListener('click', e => {
+      if (e.target === popup || e.target.closest('button')) popup.close();
+    });
+  }
+  dialog.addEventListener('close', () => {
+    if (!dialog.open && location.hash && location.hash !== '#search') {
+      history.replaceState(null,'',location.pathname + location.search);
     }
   });
-}, { passive: true });
 
-    const settingsBtn = document.getElementById('settingsBtn');
-    const settingsMenu = document.getElementById('settingsMenu');
+  byId('exportBtn').addEventListener('click', () => {
+    if (!catalog) return;
+    const url = URL.createObjectURL(new Blob([JSON.stringify(catalog,null,2)],{type:'application/json'}));
+    const link = element('a');
+    link.href = url;
+    link.download = 'Items.json';
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(url),1000);
+    showMenu(null);
+  });
 
-    const appsBtn = document.getElementById('appsBtn');
-    const appsMenu = document.getElementById('appsMenu');
-
-    function closeHeaderMenus() {
-      if (settingsMenu) {
-        settingsMenu.classList.remove('open');
-        settingsMenu.setAttribute('aria-hidden', 'true');
-      }
-      if (settingsBtn) settingsBtn.setAttribute('aria-expanded', 'false');
-
-      if (appsMenu) {
-        appsMenu.classList.remove('open');
-        appsMenu.setAttribute('aria-hidden', 'true');
-      }
-      if (appsBtn) appsBtn.setAttribute('aria-expanded', 'false');
-    }
-
-    function openMenu(btn, menu) {
-      menu.classList.add('open');
-      menu.setAttribute('aria-hidden', 'false');
-      btn.setAttribute('aria-expanded', 'true');
-    }
-
-    function toggleExclusive(btn, menu, otherBtn, otherMenu) {
-      const willOpen = !menu.classList.contains('open');
-
-      if (otherMenu) {
-        otherMenu.classList.remove('open');
-        otherMenu.setAttribute('aria-hidden', 'true');
-      }
-      if (otherBtn) otherBtn.setAttribute('aria-expanded', 'false');
-
-      menu.classList.remove('open');
-      menu.setAttribute('aria-hidden', 'true');
-      btn.setAttribute('aria-expanded', 'false');
-
-      if (willOpen) openMenu(btn, menu);
-    }
-
-    settingsBtn?.addEventListener('click', (e) => {
-      e.stopPropagation();
-      toggleExclusive(settingsBtn, settingsMenu, appsBtn, appsMenu);
-    });
-
-    appsBtn?.addEventListener('click', (e) => {
-      e.stopPropagation();
-      toggleExclusive(appsBtn, appsMenu, settingsBtn, settingsMenu);
-    });
-
-    document.addEventListener('click', (event) => {
-      const clickedInside =
-        settingsMenu?.contains(event.target) || settingsBtn?.contains(event.target) ||
-        appsMenu?.contains(event.target) || appsBtn?.contains(event.target);
-
-      if (!clickedInside) closeHeaderMenus();
-    });
-
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') closeHeaderMenus();
-    });
-
-    document.getElementById('joinBtn')?.addEventListener('click', async () => {
-      try { await navigator.clipboard.writeText('griefergames.net'); } catch (_) {}
-    });
-
-searchInput.addEventListener('input', () => {
-  searchClear.style.display = searchInput.value.trim() ? 'block' : 'none';
-
-  if (!searchInput.value.includes('|')) {
-    document.getElementById('categoryFilterDropdown').selectedIndex = 0;
-  }
-
-  resetPaging();
-  renderCategories();
-});
-
-    searchClear.addEventListener('click', () => {
-      searchInput.value = '';
-      searchClear.style.display = 'none';
-      document.getElementById('categoryFilterDropdown').selectedIndex = 0;
-      renderCategories();
-resetPaging();
-    });
-
- function renderCategories() {
-    const rawInput = searchInput.value.trim();
-
-    const isFilterQuery = rawInput.includes('|');
-
-    const useSearch = rawInput.length >= SEARCH_MIN || isFilterQuery;
-
-    const rawLower = rawInput.toLowerCase();
-    const normalizedQuery = normalizeText(rawInput);
-    const searchTokens = normalizedQuery.length ? normalizedQuery.split(' ').filter(Boolean) : [];
-
-    function entryMatchesSearch(entry) {
-      if (isFilterQuery) {
-        const text = [
-          entry.title?.toLowerCase(),
-          entry.description?.replace(/<credits>/gi, '')?.toLowerCase(),
-          entry.label?.toLowerCase()
-        ];
-        return text.some(t => t && t.includes(rawLower));
-      }
-
-      const combined = normalizeText(
-              `${entry.title || ''} ${(entry.description || '').replace(/<credits>/gi, '')} ${entry.label || ''}`
-      );
-
-      return searchTokens.every(token => combined.includes(token));
-    }
-
-  categoriesContainer.innerHTML = '';
-
-  totalMatchesAll = 0;
-
-  let remainingToRender = renderLimit;
-
-  for (const category of Object.keys(data)) {
-    const entriesArr = data[category];
-    const totalEntries = entriesArr.length;
-
-    let matchedCount = useSearch ? 0 : totalEntries;
-
-    if (!(category in categoryState)) categoryState[category] = true;
-
-    const categoryDiv = document.createElement('div');
-    categoryDiv.className = 'category';
-    categoryDiv.onclick = () => {
-      categoryState[category] = !categoryState[category];
-      renderCategories();
-    };
-
-    const categoryEntries = document.createElement('div');
-    categoryEntries.className = 'entries';
-    if (!categoryState[category]) categoryEntries.classList.add('hidden');
-
-    const frag = document.createDocumentFragment();
-
-    if (!useSearch) {
-      const canRender = categoryState[category] ? Math.min(totalEntries, remainingToRender) : 0;
-
-      for (let i = 0; i < canRender; i++) {
-        const entry = entriesArr[i];
-
-        const entryDiv = document.createElement('div');
-        entryDiv.className = 'entry';
-        entryDiv.onclick = () => openOverlay(entry);
-
-        const img = document.createElement('img');
-        img.src = entry.image;
-        img.loading = 'lazy';
-        img.decoding = 'async';
-
-        const title = document.createElement('div');
-        title.className = 'entry-title';
-        title.textContent = entry.title;
-
-        if (entry.label) {
-          const label = document.createElement('div');
-          label.className = 'label';
-          label.textContent = entry.label;
-          entryDiv.appendChild(label);
-        }
-
-        entryDiv.appendChild(img);
-        entryDiv.appendChild(title);
-        frag.appendChild(entryDiv);
-      }
-
-      remainingToRender -= canRender;
-      totalMatchesAll += totalEntries;
-    } else {
-      for (const entry of entriesArr) {
-        if (!entryMatchesSearch(entry)) continue;
-
-        matchedCount++;
-
-        if (categoryState[category] && remainingToRender > 0) {
-          const entryDiv = document.createElement('div');
-          entryDiv.className = 'entry';
-          entryDiv.onclick = () => openOverlay(entry);
-
-          const img = document.createElement('img');
-          img.src = entry.image;
-          img.loading = 'lazy';
-          img.decoding = 'async';
-
-          const title = document.createElement('div');
-          title.className = 'entry-title';
-          title.textContent = entry.title;
-
-          if (entry.label) {
-            const label = document.createElement('div');
-            label.className = 'label';
-            label.textContent = entry.label;
-            entryDiv.appendChild(label);
-          }
-
-          entryDiv.appendChild(img);
-          entryDiv.appendChild(title);
-          frag.appendChild(entryDiv);
-
-          remainingToRender--;
-        }
-      }
-
-      totalMatchesAll += matchedCount;
-    }
-
-    const displayCount = useSearch ? matchedCount : totalEntries;
-
-    const categoryTitleSpan = document.createElement('span');
-    categoryTitleSpan.className = 'category-title';
-    categoryTitleSpan.textContent = `${category} Netzwerk`;
-
-    const categoryCountSpan = document.createElement('span');
-    categoryCountSpan.className = 'category-count';
-    categoryCountSpan.textContent = `${displayCount} Items`;
-
-    const arrowSpan = document.createElement('span');
-    arrowSpan.className = 'category-arrow';
-    arrowSpan.textContent = categoryState[category] ? '▼' : '▶';
-
-    categoryDiv.appendChild(categoryTitleSpan);
-
-    const rightWrapper = document.createElement('div');
-    rightWrapper.style.display = 'flex';
-    rightWrapper.style.gap = '10px';
-    rightWrapper.style.alignItems = 'center';
-
-    rightWrapper.appendChild(categoryCountSpan);
-    rightWrapper.appendChild(arrowSpan);
-    categoryDiv.appendChild(rightWrapper);
-
-    if (!useSearch || matchedCount > 0) {
-      categoriesContainer.appendChild(categoryDiv);
-      categoryEntries.appendChild(frag);
-      categoriesContainer.appendChild(categoryEntries);
-    }
-
-    if (!useSearch && remainingToRender <= 0) {
-      break;
+  async function load() {
+    status.replaceChildren('Items werden geladen …');
+    try {
+      const response = await fetch('Items.json',{cache:'no-cache',signal:AbortSignal.timeout(15000)});
+      if (!response.ok) throw Error();
+      const data = await response.json();
+      groups = prepare(data);
+      catalog = data;
+      search.disabled = filter.disabled = byId('exportBtn').disabled = false;
+      status.hidden = true;
+      render();
+      fromHash();
+    } catch {
+      const retry = element('button','btn','Erneut versuchen');
+      retry.type = 'button';
+      retry.addEventListener('click',load,{once:true});
+      status.hidden = false;
+      status.replaceChildren('Die Item-Liste konnte nicht geladen werden. ',retry);
     }
   }
-
-  styleRows();
-
-  const noResults = document.getElementById('noResultsMessage');
-  const hasAnyMatch = totalMatchesAll > 0;
-
-  if (useSearch && !hasAnyMatch) {
-    noResults.style.display = 'none';
-    noResults.classList.remove('visible');
-
-    setTimeout(() => {
-      const stillNothing = document.querySelectorAll('.entry').length === 0;
-      if (stillNothing) {
-        noResults.style.display = 'block';
-        requestAnimationFrame(() => noResults.classList.add('visible'));
-      }
-    }, 1500);
-  } else {
-    noResults.style.display = 'none';
-    noResults.classList.remove('visible');
-  }
-}
-
-    function openOverlay(entry) {
-      overlayImageLink.href = entry.image;
-      overlayImage.src = entry.image;
-      overlayImage.alt = entry.title;
-      overlayTitle.textContent = entry.title;
-
-      let description = entry.description || '';
-      if (entry.credits) {
-        description = description
-          .replaceAll('<credits>', `Vielen Dank an <span style="color: #8aaaff;">${entry.credits}</span> für den Beitrag! 🤝`)
-          .replaceAll('<creditsIM>', `Das Bild stammt von <span style="color: #ffb347;">${entry.credits}</span> – danke für deinen Support! ✨`)
-          .replaceAll('<creditsT>', `Das Item hätten wir ohne <span style="color: #8aaaff;">${entry.credits}</span> nicht auf dem Schirm gehabt, danke dir! 📝`);
-      }
-      overlayDescription.innerHTML = description.replace(/\n/g, '<br>');
-
-      overlay.style.display = 'flex';
-
-      const entryName = encodeURIComponent(entry.title.replace(/\s+/g, '_'));
-      history.pushState({ entry: entryName }, '', `#${entryName}`);
-    }
-
-    function closeOverlay() {
-      overlay.style.display = 'none';
-      const currentURL = new URL(window.location.href);
-      currentURL.hash = '';
-      history.pushState({}, '', currentURL.toString());
-    }
-
-    function closeOverlayOnOutsideClick(event) {
-      if (event.target === overlay) closeOverlay();
-    }
-
-    function openEntryFromHash() {
-      const hash = window.location.hash.substring(1);
-      if (!hash) return;
-
-      const decodedHash = decodeURIComponent(hash).replace(/_/g, ' ');
-      for (const category in data) {
-        const entry = data[category].find(e => e.title === decodedHash);
-        if (entry) {
-          openOverlay(entry);
-          break;
-        }
-      }
-    }
-
-    async function loadInitData() {
-      try {
-        const response = await fetch(`Items.json?v=3&ts=${Date.now()}`);
-        data = await response.json();
-        renderCategories();
-        openEntryFromHash();
-      } catch (error) {
-        console.error('Fehler beim Laden der Daten:', error);
-      }
-    }
-
-    function exportData() {
-      const dataStr = JSON.stringify(data, null, 2);
-      const blob = new Blob([dataStr], { type: 'application/json' });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = 'Items.json';
-      a.click();
-      URL.revokeObjectURL(url);
-      closeHeaderMenus();
-    }
-
-    function importData(event) {
-      const file = event.target.files[0];
-      if (!file) return;
-
-      const reader = new FileReader();
-      reader.onload = function(e) {
-        try {
-          const importedData = JSON.parse(e.target.result);
-          data = importedData;
-          renderCategories();
-          alert('Items erfolgreich importiert!');
-          closeHeaderMenus();
-        } catch (err) {
-          alert('Ungültige JSON-Datei!');
-        }
-      };
-      reader.readAsText(file);
-    }
-
-    async function loadCategories() {
-      try {
-        const response = await fetch("categories.json");
-        const rawData = await response.json();
-
-        const currentYear = new Date().getFullYear();
-        const nextYear = currentYear + 1;
-
-        for (const key in rawData) {
-          const item = rawData[key];
-          if (item.priorityRange) {
-            let start = item.priorityRange.start;
-            let end = item.priorityRange.end;
-
-            if (start.includes("20xx")) start = start.replace("20xx", currentYear);
-
-            if (end.includes("20xx")) {
-              const endMonth = parseInt(end.split("-")[1], 10);
-              const yearToUse = endMonth < 3 ? nextYear : currentYear;
-              end = end.replace("20xx", yearToUse);
-            }
-
-            item.priorityRange.start = start;
-            item.priorityRange.end = end;
-          }
-        }
-
-        categoryFilters = rawData;
-        populateCategoryFilter();
-      } catch (error) {
-        console.error("Fehler beim Laden der Kategorien:", error);
-      }
-    }
-
-    function isInDateRange(start, end) {
-      const today = new Date();
-      return new Date(start) <= today && today <= new Date(end);
-    }
-
-    function getSortedCategoriesWithPriority() {
-      const now = [];
-      const others = [];
-
-      for (const [key, config] of Object.entries(categoryFilters)) {
-        if (config.hidden) continue;
-
-        if (config.priorityRange) {
-          const { start, end } = config.priorityRange;
-          if (isInDateRange(start, end)) {
-            now.push({ key, config });
-            continue;
-          }
-        }
-        others.push({ key, config });
-      }
-
-      now.sort((a, b) => (a.config.priority ?? 999) - (b.config.priority ?? 999));
-      return [...now, ...others].map(entry => [entry.key, entry.config]);
-    }
-
-    function populateCategoryFilter() {
-      const dropdown = document.getElementById('categoryFilterDropdown');
-      dropdown.innerHTML = '<option value="" disabled selected>Kategorien</option>';
-
-      const sorted = getSortedCategoriesWithPriority();
-
-      sorted.forEach(([category, config]) => {
-        const option = document.createElement('option');
-        option.value = category;
-
-        const isActive = config.priorityRange && isInDateRange(config.priorityRange.start, config.priorityRange.end);
-        const displayName = category.replace(/^\*/, '');
-        option.textContent = isActive ? `★ ${displayName}` : displayName;
-
-        dropdown.appendChild(option);
-      });
-    }
-
-    function applyCategoryFilter() {
-      const dropdown = document.getElementById('categoryFilterDropdown');
-      const selectedCategory = dropdown.value;
-
-      if (selectedCategory === "Alles") {
-        searchInput.value = "";
-      } else {
-        searchInput.value = categoryFilters[selectedCategory]?.filter || "";
-      }
-
-      searchClear.style.display = searchInput.value.trim() ? 'block' : 'none';
-resetPaging();      
-renderCategories();
-    }
-
-    function styleRows() {
-      const categories = document.querySelectorAll('.entries');
-      categories.forEach((category) => {
-        const entries = Array.from(category.children);
-        let currentRowTop = 0;
-        let currentRow = [];
-        let isEvenRow = true;
-
-        entries.forEach((entry) => {
-          const entryTop = entry.offsetTop;
-          if (entryTop !== currentRowTop) {
-            applyRowStyle(currentRow, isEvenRow);
-            currentRow = [];
-            currentRowTop = entryTop;
-            isEvenRow = !isEvenRow;
-          }
-          currentRow.push(entry);
-        });
-
-        applyRowStyle(currentRow, isEvenRow);
-      });
-    }
-
-    function applyRowStyle(row, isEvenRow) {
-      const color = isEvenRow ? 'rgba(255,255,255,0.03)' : 'rgba(255,255,255,0.06)';
-      row.forEach((entry) => {
-        entry.style.backgroundColor = color;
-      });
-    }
-
-    function openInfoPopup() {
-      document.getElementById('info-popup').style.display = 'flex';
-      closeHeaderMenus();
-    }
-    function closeInfoPopup(event) {
-      const popup = document.getElementById('info-popup');
-      if (!event || event.target === popup || event.target.tagName === 'BUTTON') {
-        popup.style.display = 'none';
-      }
-    }
-
-    function closeAddOverlayOnOutsideClick(event) {
-      const addOverlay = document.getElementById('add-overlay');
-      if (event.target === addOverlay) closeAddOverlay();
-    }
-    function closeAddOverlay() {
-      document.getElementById('add-overlay').style.display = 'none';
-    }
-    function saveNewEntry() {
-      const title = document.getElementById('add-title').value;
-      const image = document.getElementById('add-image').value;
-      const description = document.getElementById('add-description').value;
-      const label = document.getElementById('add-label').value;
-      const category = document.getElementById('add-category').value;
-
-      if (title) {
-        data[category].push({ title, image, description, label });
-        sortEntries();
-        renderCategories();
-        closeAddOverlay();
-
-        const successMessage = document.getElementById('success-message');
-        successMessage.style.display = 'block';
-        setTimeout(() => successMessage.style.display = 'none', 2000);
-      } else {
-        alert('Name ist erforderlich!');
-      }
-    }
-
-    function openEditOverlay(entry, category) {
-      editOverlay.style.display = 'flex';
-      document.getElementById('edit-title').value = entry.title;
-      document.getElementById('edit-image').value = entry.image;
-      document.getElementById('edit-description').value = entry.description || '';
-      document.getElementById('edit-label').value = entry.label || '';
-      document.getElementById('edit-category').value = category;
-      editEntry = { entry, category };
-    }
-    function closeEditOverlay() {
-      editOverlay.style.display = 'none';
-    }
-    function closeEditOverlayOnOutsideClick(event) {
-      if (event.target === editOverlay) closeEditOverlay();
-    }
-    function saveEdit() {
-      const title = document.getElementById('edit-title').value;
-      const image = document.getElementById('edit-image').value;
-      const description = document.getElementById('edit-description').value;
-      const label = document.getElementById('edit-label').value;
-      const category = document.getElementById('edit-category').value;
-
-      if (title && editEntry) {
-        const { entry, category: oldCategory } = editEntry;
-        data[oldCategory] = data[oldCategory].filter(e => e !== entry);
-        data[category].push({ title, image, description, label });
-        sortEntries();
-        renderCategories();
-        closeEditOverlay();
-      }
-    }
-    function deleteEntryFromEditOverlay() {
-      if (editEntry) {
-        const { entry, category } = editEntry;
-        data[category] = data[category].filter(e => e !== entry);
-        sortEntries();
-        renderCategories();
-        closeEditOverlay();
-
-        const successMessage = document.getElementById('successdel-message');
-        successMessage.style.display = 'block';
-        setTimeout(() => successMessage.style.display = 'none', 2000);
-      }
-    }
-
-    function sortEntries(sortType = 'alphabetical') {
-      const transformUmlaut = (str) =>
-        str
-          .replace(/Ä/g, 'Ae')
-          .replace(/Ö/g, 'Oe')
-          .replace(/Ü/g, 'Ue')
-          .replace(/ä/g, 'ae')
-          .replace(/ö/g, 'oe')
-          .replace(/ü/g, 'ue');
-
-      for (const category in data) {
-        if (sortType === 'alphabetical') {
-          data[category].sort((a, b) => {
-            const titleA = transformUmlaut(a.title.toLowerCase());
-            const titleB = transformUmlaut(b.title.toLowerCase());
-            return titleA.localeCompare(titleB);
-          });
-        } else if (sortType === 'reverse-alphabetical') {
-          data[category].sort((a, b) => {
-            const titleA = transformUmlaut(a.title.toLowerCase());
-            const titleB = transformUmlaut(b.title.toLowerCase());
-            return titleB.localeCompare(titleA);
-          });
-        }
-      }
-    }
-
-    document.addEventListener('DOMContentLoaded', () => {
-      openEntryFromHash();
-      window.addEventListener('hashchange', openEntryFromHash);
-
-      loadInitData();
-      loadCategories();
-
-      window.addEventListener('resize', styleRows);
-    });
-  </script>
-
+  configureFilters();
+  load();
+})();
+</script>
 </body>
 </html>
