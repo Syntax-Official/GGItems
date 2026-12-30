@@ -1,0 +1,47 @@
+name: Item-Liste prüfen
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Daten und Bilder prüfen
+        shell: python
+        run: |
+          import json
+          import re
+          from pathlib import Path
+
+          data = json.loads(Path("Items.json").read_text(encoding="utf-8"))
+          if not isinstance(data, dict) or set(data) != {"1.8", "Cloud"}:
+              raise SystemExit("Netzwerke prüfen")
+          images = {p.name for p in Path("img").iterdir() if p.is_file() and not p.is_symlink()}
+          missing = set()
+          for network, items in data.items():
+              if not isinstance(items, list) or not items:
+                  raise SystemExit(f"{network} enthält keine Liste mit Items")
+              seen = set()
+              for number, item in enumerate(items, 1):
+                  if (not isinstance(item, dict)
+                      or not isinstance(item.get("title"), str) or not item["title"].strip()
+                      or not isinstance(item.get("image"), str)
+                      or any(not isinstance(item.get(k, ""), str) for k in ("description", "credits", "label"))
+                      or not re.fullmatch(r"/img/[^/\\?#%\x00-\x1f]+\.png", item["image"], re.I)):
+                      raise SystemExit(f"{network} · Eintrag {number} ist ungültig")
+                  entry = json.dumps(item, sort_keys=True)
+                  if entry in seen:
+                      raise SystemExit(f"{network} · Eintrag {number} ist doppelt")
+                  seen.add(entry)
+                  if item["image"][5:] not in images:
+                      missing.add(item["image"])
+          for path in sorted(missing):
+              print(f"::warning file=Items.json::Bild fehlt – {path}")
+          print(f"{sum(map(len, data.values()))} Einträge geprüft, {len(missing)} fehlende Bilder")
