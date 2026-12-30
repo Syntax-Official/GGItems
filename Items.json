@@ -11430,13 +11430,6 @@
   ],
   "Cloud": [
     {
-      "title": " Dunkle Funken-Flügel",
-      "image": "/img/darf_spark_wings.png",
-      "description": "Kosmetisches Rpckenaccessoires\nNutze es in /cosmetics als Flügel/Rucksack\n\nTotem der Unsterblichkeit",
-      "credits": "",
-      "label": "Swap-Token 2026"
-    },
-    {
       "title": "/kopf-Token",
       "image": "/img/_kopf-Token_Cloud.png",
       "description": "Mit einem Kopf-Token kannst du ein weiteres\nMal, /kopf verwenden.\n\nBenötigt /kopf Rechte\n\nBenutzen, um einen Kopf-Token gutzuschreiben.\n\nAuf dem Kopf:\n+2 Rüstung\n\nKupferhelm",
@@ -13378,6 +13371,13 @@
       "image": "/img/0i3kwaX.png",
       "description": "Hebt alle Community-Strafen auf und befreit dich aus dem Gefängnis.\n\nKlicke, um das Ticket einzulösen.\n\nBannervorlage",
       "label": "Winter-Kiste 2024"
+    },
+    {
+      "title": " Dunkle Funken-Flügel",
+      "image": "/img/darf_spark_wings.png",
+      "description": "Kosmetisches Rpckenaccessoires\nNutze es in /cosmetics als Flügel/Rucksack\n\nTotem der Unsterblichkeit",
+      "credits": "",
+      "label": "Swap-Token 2026"
     },
     {
       "title": "Duplizierter Endstein",
